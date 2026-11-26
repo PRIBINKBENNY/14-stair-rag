@@ -92,3 +92,37 @@ class Dense:
 
     def search(self, query: str, k: int = 5) -> list[int]:
         return list(np.argsort(-self.scores(query), kind="stable")[:k])
+
+
+class StructBM25(BM25):
+    """BM25 plus evidence from the section's ancestors (how well each enclosing chapter/section matches as a whole).
+
+    Uses the outline but needs no training. `weight` was chosen on one manual and checked on the other (see README).
+    """
+
+    name = "Struct-BM25 (ancestors)"
+
+    def __init__(self, doc: Document, weight: float = 0.5):
+        super().__init__(doc)
+        self.weight = weight
+        self.sub = BM25.__new__(BM25)
+        self.sub.doc, self.sub.k1, self.sub.b = doc, 1.2, 0.75
+        self.sub.toks = [tokens(" ".join(s.path) + " " + doc.subtree_text(s.sid)) for s in doc.sections]
+        self.sub.tf = [Counter(t) for t in self.sub.toks]
+        self.sub.len = np.array([len(t) for t in self.sub.toks], float)
+        self.sub.avg = self.sub.len.mean()
+        df = Counter(w for t in self.sub.toks for w in set(t))
+        n = len(self.sub.toks)
+        self.sub.idf = {w: math.log(1 + (n - d + 0.5) / (d + 0.5)) for w, d in df.items()}
+        self.anc = []
+        for s in doc.sections:
+            a, p = [], s.parent
+            while p is not None:
+                a.append(p)
+                p = doc.sections[p].parent
+            self.anc.append(a)
+
+    def scores(self, query: str) -> np.ndarray:
+        z = lambda x: (x - x.mean()) / (x.std() + 1e-9)  # noqa: E731
+        own, sub = z(super().scores(query)), z(self.sub.scores(query))
+        return own + self.weight * np.array([max((sub[j] for j in a), default=0.0) for a in self.anc])

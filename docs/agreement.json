@@ -1,0 +1,7 @@
+{
+ "n": 156,
+ "agree_share": 0.5384615384615384,
+ "acc_when_agree": 0.7023809523809523,
+ "acc_when_disagree": 0.375,
+ "pair_hit_when_disagree": 0.5694444444444444
+}

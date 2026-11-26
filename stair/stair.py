@@ -24,12 +24,13 @@ from .text import tokens
 ROOT = -1
 
 
+def grams(t: str) -> list[str]:
+    w = tokens(t)
+    return w + [a + " " + b for a, b in zip(w, w[1:])]
+
+
 def _features(texts_for_vocab):
     from sklearn.feature_extraction.text import TfidfVectorizer
-
-    def grams(t):
-        w = tokens(t)
-        return w + [a + " " + b for a, b in zip(w, w[1:])]
 
     vec = TfidfVectorizer(analyzer=grams, sublinear_tf=True, min_df=1)
     vec.fit(texts_for_vocab)

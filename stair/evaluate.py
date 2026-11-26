@@ -59,6 +59,14 @@ def evaluate(make, docs: dict[str, Document], questions: list[dict], k: int = 5)
     return Result(name, float(np.mean(hits1)), float(np.mean(hits5)), float(np.mean(rr)), float(np.mean(ch)), ms, per)
 
 
+def paired_bootstrap(a: Result, b: Result, n: int = 4000, seed: int = 0) -> tuple[float, float, float]:
+    """Recall@1 difference a-b with a 95% paired bootstrap interval over questions."""
+    x = np.array([p["rank"] == 1 for p in a.per_q], float) - np.array([p["rank"] == 1 for p in b.per_q], float)
+    rng = np.random.default_rng(seed)
+    boots = rng.choice(x, size=(n, len(x))).mean(1)
+    return float(x.mean()), float(np.percentile(boots, 2.5)), float(np.percentile(boots, 97.5))
+
+
 def table(results: list[Result]) -> str:
     rows = ["| retriever | Recall@1 | Recall@5 | MRR | right chapter @1 | ms/query |", "|---|---|---|---|---|---|"]
     for r in results:
@@ -67,15 +75,19 @@ def table(results: list[Result]) -> str:
 
 
 def main() -> int:
-    from .baselines import BM25, Dense, TfIdf
+    from .baselines import BM25, Dense, StructBM25, TfIdf
     from .stair import DSILite, StairLite
 
     docs, qs = load_docs(), load_questions()
-    results = [evaluate(m, docs, qs) for m in (BM25, TfIdf, Dense, DSILite, StairLite)]
+    results = [evaluate(m, docs, qs) for m in (BM25, TfIdf, Dense, DSILite, StairLite, StructBM25)]
     out = ROOT / "docs" / "results.json"
     out.write_text(json.dumps([{k: v for k, v in r.__dict__.items()} for r in results], indent=1))
     print(f"{len(qs)} held-out questions over {sum(len(d.sections) for d in docs.values())} sections\n")
     print(table(results))
+    print("\nRecall@1 difference vs BM25 (95% paired bootstrap CI):")
+    for r in results[1:]:
+        d, lo, hi = paired_bootstrap(r, results[0])
+        print(f"  {r.name:26s} {d:+.1%}  [{lo:+.1%}, {hi:+.1%}]")
     return 0
 
 

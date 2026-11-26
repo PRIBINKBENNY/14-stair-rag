@@ -1,0 +1,156 @@
+{"doc": "flask-guide", "q": "Which Python versions does Flask support?", "path": "Installation > Python Version"}
+{"doc": "flask-guide", "q": "How do I make an isolated environment for my project before installing Flask?", "path": "Installation > Virtual environments > Create an environment"}
+{"doc": "flask-guide", "q": "What packages get pulled in automatically when I install Flask?", "path": "Installation > Dependencies"}
+{"doc": "flask-guide", "q": "Turn on the interactive debugger and automatic reloading while developing", "path": "Quickstart > Debug Mode"}
+{"doc": "flask-guide", "q": "How do I stop user input from being injected as HTML when I return it?", "path": "Quickstart > HTML Escaping"}
+{"doc": "flask-guide", "q": "Capture part of the URL as an integer argument to my view", "path": "Quickstart > Routing > Variable Rules"}
+{"doc": "flask-guide", "q": "Why does a URL with a trailing slash redirect but one without gives 404?", "path": "Quickstart > Routing > Unique URLs / Redirection Behavior"}
+{"doc": "flask-guide", "q": "Generate the URL for a view function instead of hard-coding it", "path": "Quickstart > Routing > URL Building"}
+{"doc": "flask-guide", "q": "Make one route accept both GET and POST", "path": "Quickstart > Routing > HTTP Methods"}
+{"doc": "flask-guide", "q": "How do I read a value a user submitted in a form?", "path": "Quickstart > Accessing Request Data > The Request Object"}
+{"doc": "flask-guide", "q": "Save a file that a user sent through an HTML form", "path": "Quickstart > Accessing Request Data > File Uploads"}
+{"doc": "flask-guide", "q": "Read and set cookies on the client", "path": "Quickstart > Accessing Request Data > Cookies"}
+{"doc": "flask-guide", "q": "Send the user somewhere else or abort with an error code", "path": "Quickstart > Redirects and Errors"}
+{"doc": "flask-guide", "q": "If my view returns a dict, what does Flask do with it?", "path": "Quickstart > About Responses > APIs with JSON"}
+{"doc": "flask-guide", "q": "Remember who is logged in across requests using a signed cookie", "path": "Quickstart > Sessions"}
+{"doc": "flask-guide", "q": "Show a one-time notice to the user on the next page", "path": "Quickstart > Message Flashing"}
+{"doc": "flask-guide", "q": "Wrap my app with WSGI middleware like ProxyFix", "path": "Quickstart > Hooking in WSGI Middleware"}
+{"doc": "flask-guide", "q": "How should the files and folders of the tutorial project be organised?", "path": "Tutorial > Project Layout"}
+{"doc": "flask-guide", "q": "Write a create_app function that builds and configures the app", "path": "Tutorial > Application Setup > The Application Factory"}
+{"doc": "flask-guide", "q": "Open a sqlite connection once per request and close it at the end", "path": "Tutorial > Define and Access the Database > Connect to the Database"}
+{"doc": "flask-guide", "q": "Add a flask init-db command that runs schema.sql", "path": "Tutorial > Define and Access the Database > Register with the Application"}
+{"doc": "flask-guide", "q": "Write the view that signs up a new user and hashes their password", "path": "Tutorial > Blueprints and Views > The First View: Register"}
+{"doc": "flask-guide", "q": "Decorator that sends anonymous users to the login page", "path": "Tutorial > Blueprints and Views > Require Authentication in Other Views"}
+{"doc": "flask-guide", "q": "Shared base HTML template that other pages extend in the tutorial", "path": "Tutorial > Templates > The Base Layout"}
+{"doc": "flask-guide", "q": "Only allow the author of a post to edit it", "path": "Tutorial > Blog Blueprint > Update"}
+{"doc": "flask-guide", "q": "Describe the project in pyproject.toml so it can be pip installed", "path": "Tutorial > Make the Project Installable > Describe the Project"}
+{"doc": "flask-guide", "q": "Measure how much of the code the tests exercise", "path": "Tutorial > Test Coverage > Running the Tests"}
+{"doc": "flask-guide", "q": "Generate a random secret key for the production instance", "path": "Tutorial > Deploy to Production > Configure the Secret Key"}
+{"doc": "flask-guide", "q": "Make a custom Jinja filter that reverses a string", "path": "Templates > Registering Filters"}
+{"doc": "flask-guide", "q": "Inject a variable into every template automatically", "path": "Templates > Context Processors"}
+{"doc": "flask-guide", "q": "Which variables are available in templates without passing them?", "path": "Templates > Standard Context"}
+{"doc": "flask-guide", "q": "Turn off escaping for a block of trusted markup in a template", "path": "Templates > Controlling Autoescaping"}
+{"doc": "flask-guide", "q": "Set up pytest fixtures that create an app and a client", "path": "Testing Flask Applications > Fixtures"}
+{"doc": "flask-guide", "q": "Post JSON to an endpoint from a test and check the reply", "path": "Testing Flask Applications > Sending Requests with the Test Client > JSON Data"}
+{"doc": "flask-guide", "q": "Change what is stored in the session before a test request", "path": "Testing Flask Applications > Accessing and Modifying the Session"}
+{"doc": "flask-guide", "q": "Invoke a custom click command from a test", "path": "Testing Flask Applications > Running Commands with the CLI Runner"}
+{"doc": "flask-guide", "q": "Report crashes to an error tracking service like Sentry", "path": "Handling Application Errors > Error Logging Tools"}
+{"doc": "flask-guide", "q": "Register a function that runs when a 404 happens", "path": "Handling Application Errors > Error Handlers > Registering"}
+{"doc": "flask-guide", "q": "Catch every HTTPException with one handler", "path": "Handling Application Errors > Error Handlers > Generic Exception Handlers"}
+{"doc": "flask-guide", "q": "Serve a friendly page when something is not found", "path": "Handling Application Errors > Custom Error Pages"}
+{"doc": "flask-guide", "q": "Respond with a JSON error body instead of HTML for my API", "path": "Handling Application Errors > Returning API Errors as JSON"}
+{"doc": "flask-guide", "q": "Why should I never run the interactive debugger on a live server?", "path": "Debugging Application Errors > In Production"}
+{"doc": "flask-guide", "q": "Use my IDE's debugger with the Flask app", "path": "Debugging Application Errors > External Debuggers"}
+{"doc": "flask-guide", "q": "Configure logging with dictConfig before the app is created", "path": "Logging > Basic Configuration"}
+{"doc": "flask-guide", "q": "Get an email to the admins when an error is logged", "path": "Logging > Email Errors to Admins"}
+{"doc": "flask-guide", "q": "Add the requested URL and remote address to each log line", "path": "Logging > Injecting Request Information"}
+{"doc": "flask-guide", "q": "What does the SESSION_COOKIE_SECURE setting do?", "path": "Configuration Handling > Builtin Configuration Values"}
+{"doc": "flask-guide", "q": "Load settings from a TOML or JSON file", "path": "Configuration Handling > Configuring from Data Files"}
+{"doc": "flask-guide", "q": "Read every FLASK_ prefixed environment variable into config", "path": "Configuration Handling > Configuring from Environment Variables"}
+{"doc": "flask-guide", "q": "Keep separate settings for development and production using classes", "path": "Configuration Handling > Development / Production"}
+{"doc": "flask-guide", "q": "Where should files that change at runtime and shouldn't be in version control live?", "path": "Configuration Handling > Instance Folders"}
+{"doc": "flask-guide", "q": "Record which templates were rendered during a test using blinker", "path": "Signals > Subscribing to Signals"}
+{"doc": "flask-guide", "q": "Define my own signal in an extension", "path": "Signals > Creating Signals"}
+{"doc": "flask-guide", "q": "Write a view as a class so I can reuse it for several models", "path": "Class-based Views > Basic Reusable View"}
+{"doc": "flask-guide", "q": "Are class-based view instances created per request?", "path": "Class-based Views > View Lifetime and self"}
+{"doc": "flask-guide", "q": "Build a REST API where get, post and delete are separate methods on a class", "path": "Class-based Views > Method Dispatching and APIs"}
+{"doc": "flask-guide", "q": "Step by step, what happens when a request comes in?", "path": "Application Structure and Lifecycle > How a Request is Handled"}
+{"doc": "flask-guide", "q": "Use current_app in a script that runs outside a request", "path": "The Application Context > Manually Push a Context"}
+{"doc": "flask-guide", "q": "Where should I keep a database connection for the duration of a request?", "path": "The Application Context > Storing Data"}
+{"doc": "flask-guide", "q": "Run cleanup code after every request even if there was an exception", "path": "The Request Context > Callbacks and Errors > Teardown Callbacks"}
+{"doc": "flask-guide", "q": "Get the real object behind the request proxy", "path": "The Request Context > Notes On Proxies"}
+{"doc": "flask-guide", "q": "Put a set of views under a common /admin prefix", "path": "Modular Applications with Blueprints > Registering Blueprints"}
+{"doc": "flask-guide", "q": "Register a blueprint inside another blueprint", "path": "Modular Applications with Blueprints > Nesting Blueprints"}
+{"doc": "flask-guide", "q": "Give a blueprint its own templates folder", "path": "Modular Applications with Blueprints > Blueprint Resources > Templates"}
+{"doc": "flask-guide", "q": "How do I find packages that add features to Flask?", "path": "Extensions > Finding Extensions"}
+{"doc": "flask-guide", "q": "How does the flask command figure out where my app is?", "path": "Command Line Interface > Application Discovery"}
+{"doc": "flask-guide", "q": "Load FLASK_APP from a .env file automatically", "path": "Command Line Interface > Environment Variables From dotenv"}
+{"doc": "flask-guide", "q": "Add my own subcommand to the flask CLI", "path": "Command Line Interface > Custom Commands"}
+{"doc": "flask-guide", "q": "Set up a run configuration for Flask in PyCharm", "path": "Command Line Interface > PyCharm Integration"}
+{"doc": "flask-guide", "q": "The dev server says the port is already taken", "path": "Development Server > Command Line > Address already in use"}
+{"doc": "flask-guide", "q": "Simulate a request in a Python shell to poke at request data", "path": "Working with the Shell > Creating a Request Context"}
+{"doc": "flask-guide", "q": "Serve two separate Flask apps under different URL paths in one process", "path": "Patterns for Flask > Application Dispatching > Dispatch by Path"}
+{"doc": "flask-guide", "q": "Initialise an extension without binding it to a specific app object", "path": "Patterns for Flask > Application Factories > Factories & Extensions"}
+{"doc": "flask-guide", "q": "Run slow jobs in the background with a task queue", "path": "Patterns for Flask > Background Tasks with Celery"}
+{"doc": "flask-guide", "q": "Check whether a Celery job has finished and get its return value", "path": "Patterns for Flask > Background Tasks with Celery > Getting Results"}
+{"doc": "flask-guide", "q": "Change the response from inside a view before it is created, like setting a cookie later", "path": "Patterns for Flask > Deferred Request Callbacks"}
+{"doc": "flask-guide", "q": "Show a little icon in the browser tab for my site", "path": "Patterns for Flask > Adding a favicon"}
+{"doc": "flask-guide", "q": "Limit the size of uploaded files", "path": "Patterns for Flask > Uploading Files > Improving Uploads"}
+{"doc": "flask-guide", "q": "Show error and info flash messages with different styles", "path": "Patterns for Flask > Message Flashing > Flashing With Categories"}
+{"doc": "flask-guide", "q": "Call my Flask endpoint from browser JavaScript and send JSON", "path": "Patterns for Flask > JavaScript, fetch, and JSON > Making a Request with fetch"}
+{"doc": "flask-guide", "q": "Import views only when they are first used to speed up startup", "path": "Patterns for Flask > Lazily Loading Views"}
+{"doc": "flask-guide", "q": "My proxy only allows GET and POST; how do I send PATCH?", "path": "Patterns for Flask > Adding HTTP Method Overrides"}
+{"doc": "flask-guide", "q": "Use a document database with an ODM in Flask", "path": "Patterns for Flask > MongoDB with MongoEngine"}
+{"doc": "flask-guide", "q": "Turn my single module app into a package as it grows", "path": "Patterns for Flask > Large Applications as Packages > Simple Packages"}
+{"doc": "flask-guide", "q": "Compute a hash of the raw request body as it is read", "path": "Patterns for Flask > Request Content Checksums"}
+{"doc": "flask-guide", "q": "Serve a React build where every unknown path returns index.html", "path": "Patterns for Flask > Single-Page Applications"}
+{"doc": "flask-guide", "q": "Define models with the ORM declarative base without the extension", "path": "Patterns for Flask > SQLAlchemy in Flask > Declarative"}
+{"doc": "flask-guide", "q": "Helper that runs a query and returns rows as dictionaries with sqlite3", "path": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying"}
+{"doc": "flask-guide", "q": "Send a large CSV to the client piece by piece with a generator", "path": "Patterns for Flask > Streaming Contents > Basic Usage"}
+{"doc": "flask-guide", "q": "Child page that overrides blocks of a parent template", "path": "Patterns for Flask > Template Inheritance > Child Template"}
+{"doc": "flask-guide", "q": "Put the language code in every URL like /de/about", "path": "Patterns for Flask > Using URL Processors > Internationalized Application URLs"}
+{"doc": "flask-guide", "q": "Write a decorator that caches a view's output", "path": "Patterns for Flask > View Decorators > Caching Decorator"}
+{"doc": "flask-guide", "q": "Validate a registration form with WTForms in the view", "path": "Patterns for Flask > Form Validation with WTForms > In the View"}
+{"doc": "flask-guide", "q": "Protect forms against cross-site request forgery", "path": "Security Considerations > Cross-Site Request Forgery (CSRF)"}
+{"doc": "flask-guide", "q": "Tell browsers to only connect over HTTPS in future", "path": "Security Considerations > Security Headers > HTTP Strict Transport Security (HSTS)"}
+{"doc": "flask-guide", "q": "Stop other sites from embedding my pages in an iframe", "path": "Security Considerations > Security Headers > X-Frame-Options"}
+{"doc": "flask-guide", "q": "Restrict where scripts and styles can load from", "path": "Security Considerations > Security Headers > Content Security Policy (CSP)"}
+{"doc": "flask-guide", "q": "Run the app with gunicorn and four worker processes", "path": "Deploying to Production > Gunicorn > Running"}
+{"doc": "flask-guide", "q": "Pure-Python production WSGI server that works on Windows", "path": "Deploying to Production > Waitress"}
+{"doc": "flask-guide", "q": "Configure nginx as a reverse proxy in front of the app", "path": "Deploying to Production > nginx > Configuration"}
+{"doc": "flask-guide", "q": "My app sees the proxy's IP instead of the client's, how do I fix url_for and remote_addr?", "path": "Deploying to Production > Tell Flask it is Behind a Proxy"}
+{"doc": "flask-guide", "q": "Serve the Flask app from Apache with the mod_wsgi module", "path": "Deploying to Production > mod_wsgi"}
+{"doc": "flask-guide", "q": "Does making views async make Flask faster?", "path": "Using async and await > Performance"}
+{"doc": "flask-guide", "q": "When should I use Quart instead of Flask?", "path": "Using async and await > When to use Quart instead"}
+{"doc": "flask-guide", "q": "Why does Flask make you create an explicit app object instead of a global one?", "path": "Design Decisions in Flask > The Explicit Application Object"}
+{"doc": "flask-guide", "q": "What does the word micro in microframework actually mean?", "path": "Design Decisions in Flask > What does \"micro\" mean?"}
+{"doc": "flask-guide", "q": "What should I call my extension package on PyPI?", "path": "Flask Extension Development > Naming"}
+{"doc": "flask-guide", "q": "Support init_app so my extension works with the factory pattern", "path": "Flask Extension Development > The Extension Class and Initialization"}
+{"doc": "click-guide", "q": "Why choose this library over argparse?", "path": "Why Click? > Why not Argparse?"}
+{"doc": "click-guide", "q": "Print text in a way that works on every terminal and encoding", "path": "Quickstart > Echoing"}
+{"doc": "click-guide", "q": "Group several commands under one entry point", "path": "Quickstart > Nesting Commands"}
+{"doc": "click-guide", "q": "Expose my CLI as a console script when the package is installed", "path": "Setuptools Integration > Introduction"}
+{"doc": "click-guide", "q": "What is the difference between an option and an argument?", "path": "Parameters > Differences"}
+{"doc": "click-guide", "q": "Write a custom type that converts input and reports bad values", "path": "Parameters > Implementing Custom Types"}
+{"doc": "click-guide", "q": "Accept an option that takes exactly two numbers", "path": "Options > Multi Value Options"}
+{"doc": "click-guide", "q": "Let the user pass --tag several times and collect them", "path": "Options > Multiple Options"}
+{"doc": "click-guide", "q": "Support -vvv for increasing verbosity", "path": "Options > Counting"}
+{"doc": "click-guide", "q": "Make a --shout/--no-shout on-off switch", "path": "Options > Boolean Flags"}
+{"doc": "click-guide", "q": "Restrict an option to one of a few allowed strings", "path": "Options > Choice Options"}
+{"doc": "click-guide", "q": "Ask for a password with hidden input and confirmation", "path": "Options > Password Prompts"}
+{"doc": "click-guide", "q": "Make --version exit immediately before other options are processed", "path": "Options > Callbacks and Eager Options"}
+{"doc": "click-guide", "q": "Add a --yes flag to skip the are-you-sure question for dangerous commands", "path": "Options > Yes Parameters"}
+{"doc": "click-guide", "q": "Read an option's value from an environment variable with a prefix", "path": "Options > Values from Environment Variables"}
+{"doc": "click-guide", "q": "Clamp a number to a minimum and maximum", "path": "Options > Range Options"}
+{"doc": "click-guide", "q": "Accept any number of filenames as positional parameters", "path": "Arguments > Variadic Arguments"}
+{"doc": "click-guide", "q": "Take a file argument that can also be - for stdin", "path": "Arguments > File Arguments"}
+{"doc": "click-guide", "q": "Pass an argument that starts with a dash without it being treated as an option", "path": "Arguments > Option-Like Arguments"}
+{"doc": "click-guide", "q": "Share an object between a group and its subcommands", "path": "Commands and Groups > Nested Handling and Contexts"}
+{"doc": "click-guide", "q": "Run the group callback even when no subcommand is given", "path": "Commands and Groups > Group Invocation Without Command"}
+{"doc": "click-guide", "q": "Load subcommands dynamically from files in a folder", "path": "Commands and Groups > Custom Multi Commands"}
+{"doc": "click-guide", "q": "Run several subcommands in one invocation", "path": "Commands and Groups > Multi Command Chaining"}
+{"doc": "click-guide", "q": "Set default values for options from a config file via the context", "path": "Commands and Groups > Context Defaults"}
+{"doc": "click-guide", "q": "Ask the user yes or no before continuing", "path": "User Input Prompts > Confirmation Prompts"}
+{"doc": "click-guide", "q": "Write help text for my command using the docstring", "path": "Documenting Scripts > Help Texts"}
+{"doc": "click-guide", "q": "Keep my example output from being re-wrapped in help", "path": "Documenting Scripts > Preventing Rewrapping"}
+{"doc": "click-guide", "q": "Use -h as well as --help", "path": "Documenting Scripts > Help Parameter Customization"}
+{"doc": "click-guide", "q": "Build a tool with subcommands like git's clone and commit", "path": "Complex Applications > Building a Git Clone"}
+{"doc": "click-guide", "q": "Import subcommand modules only when that subcommand runs", "path": "Complex Applications > Lazily Loading Subcommands"}
+{"doc": "click-guide", "q": "Let users type a shorter prefix of a command name", "path": "Advanced Patterns > Command Aliases"}
+{"doc": "click-guide", "q": "Call another command from inside a command", "path": "Advanced Patterns > Invoking Other Commands"}
+{"doc": "click-guide", "q": "Pass options I don't recognise through to another program", "path": "Advanced Patterns > Forwarding Unknown Options"}
+{"doc": "click-guide", "q": "Close a database connection when the command finishes", "path": "Advanced Patterns > Managing Resources"}
+{"doc": "click-guide", "q": "Was this value typed by the user or did it come from the default?", "path": "Advanced Patterns > Detecting the Source of a Parameter"}
+{"doc": "click-guide", "q": "Invoke my CLI in a unit test and check the exit code and output", "path": "Testing Click Applications > Basic Testing"}
+{"doc": "click-guide", "q": "Run a test that writes files inside a temporary directory", "path": "Testing Click Applications > File System Isolation"}
+{"doc": "click-guide", "q": "Feed text to stdin during a test", "path": "Testing Click Applications > Input Streams"}
+{"doc": "click-guide", "q": "Print coloured and bold text in the terminal", "path": "Utilities > ANSI Colors"}
+{"doc": "click-guide", "q": "Show long output through less", "path": "Utilities > Pager Support"}
+{"doc": "click-guide", "q": "Open the user's text editor and get back what they typed", "path": "Utilities > Launching Editors"}
+{"doc": "click-guide", "q": "Where should my app store its config files on each OS?", "path": "Utilities > Finding Application Folders"}
+{"doc": "click-guide", "q": "Display a progress bar while iterating", "path": "Utilities > Showing Progress Bars"}
+{"doc": "click-guide", "q": "Turn on tab completion for bash or zsh", "path": "Shell Completion > Enabling Completion"}
+{"doc": "click-guide", "q": "Suggest values for an option when the user presses tab", "path": "Shell Completion > Overriding Value Completion"}
+{"doc": "click-guide", "q": "Which exception should I raise to report bad usage?", "path": "Exception Handling > Which Exceptions Exist?"}
+{"doc": "click-guide", "q": "Stop the library from catching exceptions so I can handle them myself", "path": "Exception Handling > What if I don't want that?"}
+{"doc": "click-guide", "q": "Arguments with invalid bytes in filenames on Linux", "path": "Unicode Support > Surrogate Handling"}

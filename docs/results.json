@@ -1,0 +1,4732 @@
+[
+ {
+  "name": "BM25",
+  "recall1": 0.5256410256410257,
+  "recall5": 0.8141025641025641,
+  "mrr": 0.6353632478632479,
+  "chapter1": 0.6987179487179487,
+  "ms_per_query": 0.29906169871779664,
+  "per_q": [
+   {
+    "q": "Which Python versions does Flask support?",
+    "gold": "Installation > Python Version",
+    "top": "Installation > Python Version",
+    "rank": 1
+   },
+   {
+    "q": "How do I make an isolated environment for my project before installing Flask?",
+    "gold": "Installation > Virtual environments > Create an environment",
+    "top": "Installation > Virtual environments > Activate the environment",
+    "rank": null
+   },
+   {
+    "q": "What packages get pulled in automatically when I install Flask?",
+    "gold": "Installation > Dependencies",
+    "top": "Command Line Interface > Plugins",
+    "rank": null
+   },
+   {
+    "q": "Turn on the interactive debugger and automatic reloading while developing",
+    "gold": "Quickstart > Debug Mode",
+    "top": "Development Server > Command Line > Deferred Errors on Reload",
+    "rank": 3
+   },
+   {
+    "q": "How do I stop user input from being injected as HTML when I return it?",
+    "gold": "Quickstart > HTML Escaping",
+    "top": "Security Considerations > Cross-Site Scripting (XSS)",
+    "rank": null
+   },
+   {
+    "q": "Capture part of the URL as an integer argument to my view",
+    "gold": "Quickstart > Routing > Variable Rules",
+    "top": "Quickstart > Routing > Variable Rules",
+    "rank": 1
+   },
+   {
+    "q": "Why does a URL with a trailing slash redirect but one without gives 404?",
+    "gold": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "top": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "rank": 1
+   },
+   {
+    "q": "Generate the URL for a view function instead of hard-coding it",
+    "gold": "Quickstart > Routing > URL Building",
+    "top": "Quickstart > Routing > URL Building",
+    "rank": 1
+   },
+   {
+    "q": "Make one route accept both GET and POST",
+    "gold": "Quickstart > Routing > HTTP Methods",
+    "top": "Quickstart > Routing > Variable Rules",
+    "rank": 2
+   },
+   {
+    "q": "How do I read a value a user submitted in a form?",
+    "gold": "Quickstart > Accessing Request Data > The Request Object",
+    "top": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "rank": 5
+   },
+   {
+    "q": "Save a file that a user sent through an HTML form",
+    "gold": "Quickstart > Accessing Request Data > File Uploads",
+    "top": "Quickstart > Accessing Request Data > File Uploads",
+    "rank": 1
+   },
+   {
+    "q": "Read and set cookies on the client",
+    "gold": "Quickstart > Accessing Request Data > Cookies",
+    "top": "Quickstart > Accessing Request Data > Cookies",
+    "rank": 1
+   },
+   {
+    "q": "Send the user somewhere else or abort with an error code",
+    "gold": "Quickstart > Redirects and Errors",
+    "top": "Handling Application Errors > Custom Error Pages",
+    "rank": 2
+   },
+   {
+    "q": "If my view returns a dict, what does Flask do with it?",
+    "gold": "Quickstart > About Responses > APIs with JSON",
+    "top": "Patterns for Flask > View Decorators > Templating Decorator",
+    "rank": 4
+   },
+   {
+    "q": "Remember who is logged in across requests using a signed cookie",
+    "gold": "Quickstart > Sessions",
+    "top": "Quickstart > Sessions",
+    "rank": 1
+   },
+   {
+    "q": "Show a one-time notice to the user on the next page",
+    "gold": "Quickstart > Message Flashing",
+    "top": "Tutorial > Define and Access the Database",
+    "rank": null
+   },
+   {
+    "q": "Wrap my app with WSGI middleware like ProxyFix",
+    "gold": "Quickstart > Hooking in WSGI Middleware",
+    "top": "Quickstart > Hooking in WSGI Middleware",
+    "rank": 1
+   },
+   {
+    "q": "How should the files and folders of the tutorial project be organised?",
+    "gold": "Tutorial > Project Layout",
+    "top": "Modular Applications with Blueprints > Blueprint Resources > Blueprint Resource Folder",
+    "rank": null
+   },
+   {
+    "q": "Write a create_app function that builds and configures the app",
+    "gold": "Tutorial > Application Setup > The Application Factory",
+    "top": "Deploying to Production > gevent > Running",
+    "rank": null
+   },
+   {
+    "q": "Open a sqlite connection once per request and close it at the end",
+    "gold": "Tutorial > Define and Access the Database > Connect to the Database",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask",
+    "rank": 3
+   },
+   {
+    "q": "Add a flask init-db command that runs schema.sql",
+    "gold": "Tutorial > Define and Access the Database > Register with the Application",
+    "top": "Tutorial > Define and Access the Database > Create the Tables",
+    "rank": null
+   },
+   {
+    "q": "Write the view that signs up a new user and hashes their password",
+    "gold": "Tutorial > Blueprints and Views > The First View: Register",
+    "top": "Tutorial > Blueprints and Views > Login",
+    "rank": 2
+   },
+   {
+    "q": "Decorator that sends anonymous users to the login page",
+    "gold": "Tutorial > Blueprints and Views > Require Authentication in Other Views",
+    "top": "Patterns for Flask > View Decorators > Login Required Decorator",
+    "rank": 3
+   },
+   {
+    "q": "Shared base HTML template that other pages extend in the tutorial",
+    "gold": "Tutorial > Templates > The Base Layout",
+    "top": "Tutorial > Templates > Register",
+    "rank": 3
+   },
+   {
+    "q": "Only allow the author of a post to edit it",
+    "gold": "Tutorial > Blog Blueprint > Update",
+    "top": "Tutorial > Blog Blueprint",
+    "rank": 4
+   },
+   {
+    "q": "Describe the project in pyproject.toml so it can be pip installed",
+    "gold": "Tutorial > Make the Project Installable > Describe the Project",
+    "top": "Tutorial > Make the Project Installable > Describe the Project",
+    "rank": 1
+   },
+   {
+    "q": "Measure how much of the code the tests exercise",
+    "gold": "Tutorial > Test Coverage > Running the Tests",
+    "top": "Tutorial > Test Coverage",
+    "rank": 3
+   },
+   {
+    "q": "Generate a random secret key for the production instance",
+    "gold": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "top": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "rank": 1
+   },
+   {
+    "q": "Make a custom Jinja filter that reverses a string",
+    "gold": "Templates > Registering Filters",
+    "top": "Installation > Dependencies",
+    "rank": 3
+   },
+   {
+    "q": "Inject a variable into every template automatically",
+    "gold": "Templates > Context Processors",
+    "top": "Templates > Context Processors",
+    "rank": 1
+   },
+   {
+    "q": "Which variables are available in templates without passing them?",
+    "gold": "Templates > Standard Context",
+    "top": "Templates > Standard Context",
+    "rank": 1
+   },
+   {
+    "q": "Turn off escaping for a block of trusted markup in a template",
+    "gold": "Templates > Controlling Autoescaping",
+    "top": "Quickstart > Rendering Templates",
+    "rank": 2
+   },
+   {
+    "q": "Set up pytest fixtures that create an app and a client",
+    "gold": "Testing Flask Applications > Fixtures",
+    "top": "Testing Flask Applications > Fixtures",
+    "rank": 1
+   },
+   {
+    "q": "Post JSON to an endpoint from a test and check the reply",
+    "gold": "Testing Flask Applications > Sending Requests with the Test Client > JSON Data",
+    "top": "Testing Flask Applications > Sending Requests with the Test Client > JSON Data",
+    "rank": 1
+   },
+   {
+    "q": "Change what is stored in the session before a test request",
+    "gold": "Testing Flask Applications > Accessing and Modifying the Session",
+    "top": "Tutorial > Blueprints and Views > Login",
+    "rank": 2
+   },
+   {
+    "q": "Invoke a custom click command from a test",
+    "gold": "Testing Flask Applications > Running Commands with the CLI Runner",
+    "top": "Testing Flask Applications > Running Commands with the CLI Runner",
+    "rank": 1
+   },
+   {
+    "q": "Report crashes to an error tracking service like Sentry",
+    "gold": "Handling Application Errors > Error Logging Tools",
+    "top": "Handling Application Errors > Error Logging Tools",
+    "rank": 1
+   },
+   {
+    "q": "Register a function that runs when a 404 happens",
+    "gold": "Handling Application Errors > Error Handlers > Registering",
+    "top": "Handling Application Errors > Error Handlers > Handling",
+    "rank": null
+   },
+   {
+    "q": "Catch every HTTPException with one handler",
+    "gold": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "top": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "rank": 1
+   },
+   {
+    "q": "Serve a friendly page when something is not found",
+    "gold": "Handling Application Errors > Custom Error Pages",
+    "top": "Handling Application Errors > Custom Error Pages",
+    "rank": 1
+   },
+   {
+    "q": "Respond with a JSON error body instead of HTML for my API",
+    "gold": "Handling Application Errors > Returning API Errors as JSON",
+    "top": "Handling Application Errors > Returning API Errors as JSON",
+    "rank": 1
+   },
+   {
+    "q": "Why should I never run the interactive debugger on a live server?",
+    "gold": "Debugging Application Errors > In Production",
+    "top": "Quickstart > Debug Mode",
+    "rank": null
+   },
+   {
+    "q": "Use my IDE's debugger with the Flask app",
+    "gold": "Debugging Application Errors > External Debuggers",
+    "top": "Debugging Application Errors > External Debuggers",
+    "rank": 1
+   },
+   {
+    "q": "Configure logging with dictConfig before the app is created",
+    "gold": "Logging > Basic Configuration",
+    "top": "Logging > Basic Configuration",
+    "rank": 1
+   },
+   {
+    "q": "Get an email to the admins when an error is logged",
+    "gold": "Logging > Email Errors to Admins",
+    "top": "Handling Application Errors > Logging",
+    "rank": 2
+   },
+   {
+    "q": "Add the requested URL and remote address to each log line",
+    "gold": "Logging > Injecting Request Information",
+    "top": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "rank": 3
+   },
+   {
+    "q": "What does the SESSION_COOKIE_SECURE setting do?",
+    "gold": "Configuration Handling > Builtin Configuration Values",
+    "top": "Command Line Interface > Environment Variables From dotenv",
+    "rank": 4
+   },
+   {
+    "q": "Load settings from a TOML or JSON file",
+    "gold": "Configuration Handling > Configuring from Data Files",
+    "top": "Configuration Handling > Configuring from Data Files",
+    "rank": 1
+   },
+   {
+    "q": "Read every FLASK_ prefixed environment variable into config",
+    "gold": "Configuration Handling > Configuring from Environment Variables",
+    "top": "Configuration Handling > Configuring from Environment Variables",
+    "rank": 1
+   },
+   {
+    "q": "Keep separate settings for development and production using classes",
+    "gold": "Configuration Handling > Development / Production",
+    "top": "Configuration Handling > Development / Production",
+    "rank": 1
+   },
+   {
+    "q": "Where should files that change at runtime and shouldn't be in version control live?",
+    "gold": "Configuration Handling > Instance Folders",
+    "top": "Configuration Handling > Instance Folders",
+    "rank": 1
+   },
+   {
+    "q": "Record which templates were rendered during a test using blinker",
+    "gold": "Signals > Subscribing to Signals",
+    "top": "Signals > Subscribing to Signals",
+    "rank": 1
+   },
+   {
+    "q": "Define my own signal in an extension",
+    "gold": "Signals > Creating Signals",
+    "top": "Signals",
+    "rank": 4
+   },
+   {
+    "q": "Write a view as a class so I can reuse it for several models",
+    "gold": "Class-based Views > Basic Reusable View",
+    "top": "Class-based Views > Basic Reusable View",
+    "rank": 1
+   },
+   {
+    "q": "Are class-based view instances created per request?",
+    "gold": "Class-based Views > View Lifetime and self",
+    "top": "Class-based Views",
+    "rank": 2
+   },
+   {
+    "q": "Build a REST API where get, post and delete are separate methods on a class",
+    "gold": "Class-based Views > Method Dispatching and APIs",
+    "top": "Class-based Views > Method Dispatching and APIs",
+    "rank": 1
+   },
+   {
+    "q": "Step by step, what happens when a request comes in?",
+    "gold": "Application Structure and Lifecycle > How a Request is Handled",
+    "top": "Tutorial > Keep Developing!",
+    "rank": 2
+   },
+   {
+    "q": "Use current_app in a script that runs outside a request",
+    "gold": "The Application Context > Manually Push a Context",
+    "top": "The Application Context > Manually Push a Context",
+    "rank": 1
+   },
+   {
+    "q": "Where should I keep a database connection for the duration of a request?",
+    "gold": "The Application Context > Storing Data",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask",
+    "rank": 5
+   },
+   {
+    "q": "Run cleanup code after every request even if there was an exception",
+    "gold": "The Request Context > Callbacks and Errors > Teardown Callbacks",
+    "top": "The Request Context > Callbacks and Errors > Teardown Callbacks",
+    "rank": 1
+   },
+   {
+    "q": "Get the real object behind the request proxy",
+    "gold": "The Request Context > Notes On Proxies",
+    "top": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "rank": 2
+   },
+   {
+    "q": "Put a set of views under a common /admin prefix",
+    "gold": "Modular Applications with Blueprints > Registering Blueprints",
+    "top": "Patterns for Flask > Application Factories > Basic Factories",
+    "rank": null
+   },
+   {
+    "q": "Register a blueprint inside another blueprint",
+    "gold": "Modular Applications with Blueprints > Nesting Blueprints",
+    "top": "Modular Applications with Blueprints > The Concept of Blueprints",
+    "rank": 2
+   },
+   {
+    "q": "Give a blueprint its own templates folder",
+    "gold": "Modular Applications with Blueprints > Blueprint Resources > Templates",
+    "top": "Modular Applications with Blueprints > Blueprint Resources > Templates",
+    "rank": 1
+   },
+   {
+    "q": "How do I find packages that add features to Flask?",
+    "gold": "Extensions > Finding Extensions",
+    "top": "Extensions",
+    "rank": 2
+   },
+   {
+    "q": "How does the flask command figure out where my app is?",
+    "gold": "Command Line Interface > Application Discovery",
+    "top": "Command Line Interface > Custom Commands",
+    "rank": null
+   },
+   {
+    "q": "Load FLASK_APP from a .env file automatically",
+    "gold": "Command Line Interface > Environment Variables From dotenv",
+    "top": "Command Line Interface > Environment Variables From dotenv",
+    "rank": 1
+   },
+   {
+    "q": "Add my own subcommand to the flask CLI",
+    "gold": "Command Line Interface > Custom Commands",
+    "top": "Command Line Interface > Custom Commands > Application Context",
+    "rank": 2
+   },
+   {
+    "q": "Set up a run configuration for Flask in PyCharm",
+    "gold": "Command Line Interface > PyCharm Integration",
+    "top": "Command Line Interface > PyCharm Integration",
+    "rank": 1
+   },
+   {
+    "q": "The dev server says the port is already taken",
+    "gold": "Development Server > Command Line > Address already in use",
+    "top": "Development Server > Command Line > Address already in use",
+    "rank": 1
+   },
+   {
+    "q": "Simulate a request in a Python shell to poke at request data",
+    "gold": "Working with the Shell > Creating a Request Context",
+    "top": "The Request Context > Manually Push a Context",
+    "rank": 4
+   },
+   {
+    "q": "Serve two separate Flask apps under different URL paths in one process",
+    "gold": "Patterns for Flask > Application Dispatching > Dispatch by Path",
+    "top": "Patterns for Flask > Single-Page Applications",
+    "rank": null
+   },
+   {
+    "q": "Initialise an extension without binding it to a specific app object",
+    "gold": "Patterns for Flask > Application Factories > Factories & Extensions",
+    "top": "Quickstart > Accessing Request Data > Context Locals",
+    "rank": 2
+   },
+   {
+    "q": "Run slow jobs in the background with a task queue",
+    "gold": "Patterns for Flask > Background Tasks with Celery",
+    "top": "Patterns for Flask > Background Tasks with Celery",
+    "rank": 1
+   },
+   {
+    "q": "Check whether a Celery job has finished and get its return value",
+    "gold": "Patterns for Flask > Background Tasks with Celery > Getting Results",
+    "top": "Patterns for Flask > Background Tasks with Celery > Getting Results",
+    "rank": 1
+   },
+   {
+    "q": "Change the response from inside a view before it is created, like setting a cookie later",
+    "gold": "Patterns for Flask > Deferred Request Callbacks",
+    "top": "Application Structure and Lifecycle > Application Setup",
+    "rank": 2
+   },
+   {
+    "q": "Show a little icon in the browser tab for my site",
+    "gold": "Patterns for Flask > Adding a favicon",
+    "top": "Patterns for Flask > Adding a favicon",
+    "rank": 1
+   },
+   {
+    "q": "Limit the size of uploaded files",
+    "gold": "Patterns for Flask > Uploading Files > Improving Uploads",
+    "top": "Patterns for Flask > Uploading Files > Improving Uploads",
+    "rank": 1
+   },
+   {
+    "q": "Show error and info flash messages with different styles",
+    "gold": "Patterns for Flask > Message Flashing > Flashing With Categories",
+    "top": "Patterns for Flask > Message Flashing > Flashing With Categories",
+    "rank": 1
+   },
+   {
+    "q": "Call my Flask endpoint from browser JavaScript and send JSON",
+    "gold": "Patterns for Flask > JavaScript, fetch, and JSON > Making a Request with fetch",
+    "top": "Patterns for Flask > JavaScript, fetch, and JSON",
+    "rank": 2
+   },
+   {
+    "q": "Import views only when they are first used to speed up startup",
+    "gold": "Patterns for Flask > Lazily Loading Views",
+    "top": "Templates > Streaming",
+    "rank": null
+   },
+   {
+    "q": "My proxy only allows GET and POST; how do I send PATCH?",
+    "gold": "Patterns for Flask > Adding HTTP Method Overrides",
+    "top": "Patterns for Flask > Adding HTTP Method Overrides",
+    "rank": 1
+   },
+   {
+    "q": "Use a document database with an ODM in Flask",
+    "gold": "Patterns for Flask > MongoDB with MongoEngine",
+    "top": "Patterns for Flask > MongoDB with MongoEngine",
+    "rank": 1
+   },
+   {
+    "q": "Turn my single module app into a package as it grows",
+    "gold": "Patterns for Flask > Large Applications as Packages > Simple Packages",
+    "top": "Modular Applications with Blueprints > Blueprint Resources > Blueprint Resource Folder",
+    "rank": null
+   },
+   {
+    "q": "Compute a hash of the raw request body as it is read",
+    "gold": "Patterns for Flask > Request Content Checksums",
+    "top": "Patterns for Flask > Request Content Checksums",
+    "rank": 1
+   },
+   {
+    "q": "Serve a React build where every unknown path returns index.html",
+    "gold": "Patterns for Flask > Single-Page Applications",
+    "top": "Quickstart > Routing > URL Building",
+    "rank": 2
+   },
+   {
+    "q": "Define models with the ORM declarative base without the extension",
+    "gold": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "top": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "rank": 1
+   },
+   {
+    "q": "Helper that runs a query and returns rows as dictionaries with sqlite3",
+    "gold": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying",
+    "rank": 1
+   },
+   {
+    "q": "Send a large CSV to the client piece by piece with a generator",
+    "gold": "Patterns for Flask > Streaming Contents > Basic Usage",
+    "top": "Patterns for Flask > Streaming Contents > Basic Usage",
+    "rank": 1
+   },
+   {
+    "q": "Child page that overrides blocks of a parent template",
+    "gold": "Patterns for Flask > Template Inheritance > Child Template",
+    "top": "Patterns for Flask > Template Inheritance > Child Template",
+    "rank": 1
+   },
+   {
+    "q": "Put the language code in every URL like /de/about",
+    "gold": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "top": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "rank": 1
+   },
+   {
+    "q": "Write a decorator that caches a view's output",
+    "gold": "Patterns for Flask > View Decorators > Caching Decorator",
+    "top": "Patterns for Flask > View Decorators > Caching Decorator",
+    "rank": 1
+   },
+   {
+    "q": "Validate a registration form with WTForms in the view",
+    "gold": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "top": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "rank": 1
+   },
+   {
+    "q": "Protect forms against cross-site request forgery",
+    "gold": "Security Considerations > Cross-Site Request Forgery (CSRF)",
+    "top": "Security Considerations > Cross-Site Scripting (XSS)",
+    "rank": 2
+   },
+   {
+    "q": "Tell browsers to only connect over HTTPS in future",
+    "gold": "Security Considerations > Security Headers > HTTP Strict Transport Security (HSTS)",
+    "top": "Security Considerations > Security Headers > HTTP Strict Transport Security (HSTS)",
+    "rank": 1
+   },
+   {
+    "q": "Stop other sites from embedding my pages in an iframe",
+    "gold": "Security Considerations > Security Headers > X-Frame-Options",
+    "top": "Security Considerations > Security Headers > X-Frame-Options",
+    "rank": 1
+   },
+   {
+    "q": "Restrict where scripts and styles can load from",
+    "gold": "Security Considerations > Security Headers > Content Security Policy (CSP)",
+    "top": "Command Line Interface > Custom Scripts",
+    "rank": null
+   },
+   {
+    "q": "Run the app with gunicorn and four worker processes",
+    "gold": "Deploying to Production > Gunicorn > Running",
+    "top": "Deploying to Production > Gunicorn > Running",
+    "rank": 1
+   },
+   {
+    "q": "Pure-Python production WSGI server that works on Windows",
+    "gold": "Deploying to Production > Waitress",
+    "top": "Deploying to Production > Waitress",
+    "rank": 1
+   },
+   {
+    "q": "Configure nginx as a reverse proxy in front of the app",
+    "gold": "Deploying to Production > nginx > Configuration",
+    "top": "Deploying to Production > eventlet > Binding Externally",
+    "rank": null
+   },
+   {
+    "q": "My app sees the proxy's IP instead of the client's, how do I fix url_for and remote_addr?",
+    "gold": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "top": "Logging > Injecting Request Information",
+    "rank": null
+   },
+   {
+    "q": "Serve the Flask app from Apache with the mod_wsgi module",
+    "gold": "Deploying to Production > mod_wsgi",
+    "top": "Deploying to Production > mod_wsgi",
+    "rank": 1
+   },
+   {
+    "q": "Does making views async make Flask faster?",
+    "gold": "Using async and await > Performance",
+    "top": "Using async and await > Performance",
+    "rank": 1
+   },
+   {
+    "q": "When should I use Quart instead of Flask?",
+    "gold": "Using async and await > When to use Quart instead",
+    "top": "Using async and await > When to use Quart instead",
+    "rank": 1
+   },
+   {
+    "q": "Why does Flask make you create an explicit app object instead of a global one?",
+    "gold": "Design Decisions in Flask > The Explicit Application Object",
+    "top": "Design Decisions in Flask > The Explicit Application Object",
+    "rank": 1
+   },
+   {
+    "q": "What does the word micro in microframework actually mean?",
+    "gold": "Design Decisions in Flask > What does \"micro\" mean?",
+    "top": "Design Decisions in Flask > What does \"micro\" mean?",
+    "rank": 1
+   },
+   {
+    "q": "What should I call my extension package on PyPI?",
+    "gold": "Flask Extension Development > Naming",
+    "top": "Extensions > Finding Extensions",
+    "rank": null
+   },
+   {
+    "q": "Support init_app so my extension works with the factory pattern",
+    "gold": "Flask Extension Development > The Extension Class and Initialization",
+    "top": "Flask Extension Development > The Extension Class and Initialization",
+    "rank": 1
+   },
+   {
+    "q": "Why choose this library over argparse?",
+    "gold": "Why Click? > Why not Argparse?",
+    "top": "Why Click?",
+    "rank": 2
+   },
+   {
+    "q": "Print text in a way that works on every terminal and encoding",
+    "gold": "Quickstart > Echoing",
+    "top": "Unicode Support",
+    "rank": null
+   },
+   {
+    "q": "Group several commands under one entry point",
+    "gold": "Quickstart > Nesting Commands",
+    "top": "Quickstart > Nesting Commands",
+    "rank": 1
+   },
+   {
+    "q": "Expose my CLI as a console script when the package is installed",
+    "gold": "Setuptools Integration > Introduction",
+    "top": "Setuptools Integration > Testing The Script",
+    "rank": 2
+   },
+   {
+    "q": "What is the difference between an option and an argument?",
+    "gold": "Parameters > Differences",
+    "top": "Parameters",
+    "rank": 5
+   },
+   {
+    "q": "Write a custom type that converts input and reports bad values",
+    "gold": "Parameters > Implementing Custom Types",
+    "top": "Parameters > Implementing Custom Types",
+    "rank": 1
+   },
+   {
+    "q": "Accept an option that takes exactly two numbers",
+    "gold": "Options > Multi Value Options",
+    "top": "Parameters > Differences",
+    "rank": null
+   },
+   {
+    "q": "Let the user pass --tag several times and collect them",
+    "gold": "Options > Multiple Options",
+    "top": "Utilities > Pager Support",
+    "rank": null
+   },
+   {
+    "q": "Support -vvv for increasing verbosity",
+    "gold": "Options > Counting",
+    "top": "Options > Counting",
+    "rank": 1
+   },
+   {
+    "q": "Make a --shout/--no-shout on-off switch",
+    "gold": "Options > Boolean Flags",
+    "top": "Options > Boolean Flags",
+    "rank": 1
+   },
+   {
+    "q": "Restrict an option to one of a few allowed strings",
+    "gold": "Options > Choice Options",
+    "top": "Parameters",
+    "rank": null
+   },
+   {
+    "q": "Ask for a password with hidden input and confirmation",
+    "gold": "Options > Password Prompts",
+    "top": "Options > Password Prompts",
+    "rank": 1
+   },
+   {
+    "q": "Make --version exit immediately before other options are processed",
+    "gold": "Options > Callbacks and Eager Options",
+    "top": "Options > Callbacks and Eager Options",
+    "rank": 1
+   },
+   {
+    "q": "Add a --yes flag to skip the are-you-sure question for dangerous commands",
+    "gold": "Options > Yes Parameters",
+    "top": "Options > Yes Parameters",
+    "rank": 1
+   },
+   {
+    "q": "Read an option's value from an environment variable with a prefix",
+    "gold": "Options > Values from Environment Variables",
+    "top": "Arguments > Environment Variables",
+    "rank": 2
+   },
+   {
+    "q": "Clamp a number to a minimum and maximum",
+    "gold": "Options > Range Options",
+    "top": "Options > Range Options",
+    "rank": 1
+   },
+   {
+    "q": "Accept any number of filenames as positional parameters",
+    "gold": "Arguments > Variadic Arguments",
+    "top": "Arguments > Variadic Arguments",
+    "rank": 1
+   },
+   {
+    "q": "Take a file argument that can also be - for stdin",
+    "gold": "Arguments > File Arguments",
+    "top": "Arguments > File Arguments",
+    "rank": 1
+   },
+   {
+    "q": "Pass an argument that starts with a dash without it being treated as an option",
+    "gold": "Arguments > Option-Like Arguments",
+    "top": "Options > Name Your Options",
+    "rank": 3
+   },
+   {
+    "q": "Share an object between a group and its subcommands",
+    "gold": "Commands and Groups > Nested Handling and Contexts",
+    "top": "Commands and Groups > Passing Parameters",
+    "rank": null
+   },
+   {
+    "q": "Run the group callback even when no subcommand is given",
+    "gold": "Commands and Groups > Group Invocation Without Command",
+    "top": "Commands and Groups > Callback Invocation",
+    "rank": 4
+   },
+   {
+    "q": "Load subcommands dynamically from files in a folder",
+    "gold": "Commands and Groups > Custom Multi Commands",
+    "top": "Commands and Groups > Custom Multi Commands",
+    "rank": 1
+   },
+   {
+    "q": "Run several subcommands in one invocation",
+    "gold": "Commands and Groups > Multi Command Chaining",
+    "top": "Complex Applications > Lazily Loading Subcommands > What triggers Lazy Loading?",
+    "rank": null
+   },
+   {
+    "q": "Set default values for options from a config file via the context",
+    "gold": "Commands and Groups > Context Defaults",
+    "top": "Shell Completion > Enabling Completion",
+    "rank": null
+   },
+   {
+    "q": "Ask the user yes or no before continuing",
+    "gold": "User Input Prompts > Confirmation Prompts",
+    "top": "User Input Prompts > Input Prompts",
+    "rank": 3
+   },
+   {
+    "q": "Write help text for my command using the docstring",
+    "gold": "Documenting Scripts > Help Texts",
+    "top": "Documenting Scripts > Help Texts",
+    "rank": 1
+   },
+   {
+    "q": "Keep my example output from being re-wrapped in help",
+    "gold": "Documenting Scripts > Preventing Rewrapping",
+    "top": "Documenting Scripts > Preventing Rewrapping",
+    "rank": 1
+   },
+   {
+    "q": "Use -h as well as --help",
+    "gold": "Documenting Scripts > Help Parameter Customization",
+    "top": "Exception Handling > Where are Errors Handled?",
+    "rank": null
+   },
+   {
+    "q": "Build a tool with subcommands like git's clone and commit",
+    "gold": "Complex Applications > Building a Git Clone",
+    "top": "Complex Applications > Building a Git Clone",
+    "rank": 1
+   },
+   {
+    "q": "Import subcommand modules only when that subcommand runs",
+    "gold": "Complex Applications > Lazily Loading Subcommands",
+    "top": "Complex Applications > Lazily Loading Subcommands",
+    "rank": 1
+   },
+   {
+    "q": "Let users type a shorter prefix of a command name",
+    "gold": "Advanced Patterns > Command Aliases",
+    "top": "Options > Dynamic Defaults for Prompts",
+    "rank": null
+   },
+   {
+    "q": "Call another command from inside a command",
+    "gold": "Advanced Patterns > Invoking Other Commands",
+    "top": "Complex Applications",
+    "rank": 5
+   },
+   {
+    "q": "Pass options I don't recognise through to another program",
+    "gold": "Advanced Patterns > Forwarding Unknown Options",
+    "top": "Exception Handling > Where are Errors Handled?",
+    "rank": 5
+   },
+   {
+    "q": "Close a database connection when the command finishes",
+    "gold": "Advanced Patterns > Managing Resources",
+    "top": "Advanced Patterns > Managing Resources",
+    "rank": 1
+   },
+   {
+    "q": "Was this value typed by the user or did it come from the default?",
+    "gold": "Advanced Patterns > Detecting the Source of a Parameter",
+    "top": "Options > Dynamic Defaults for Prompts",
+    "rank": null
+   },
+   {
+    "q": "Invoke my CLI in a unit test and check the exit code and output",
+    "gold": "Testing Click Applications > Basic Testing",
+    "top": "Testing Click Applications > Basic Testing",
+    "rank": 1
+   },
+   {
+    "q": "Run a test that writes files inside a temporary directory",
+    "gold": "Testing Click Applications > File System Isolation",
+    "top": "Testing Click Applications > File System Isolation",
+    "rank": 1
+   },
+   {
+    "q": "Feed text to stdin during a test",
+    "gold": "Testing Click Applications > Input Streams",
+    "top": "Unicode Support",
+    "rank": 3
+   },
+   {
+    "q": "Print coloured and bold text in the terminal",
+    "gold": "Utilities > ANSI Colors",
+    "top": "Utilities > ANSI Colors",
+    "rank": 1
+   },
+   {
+    "q": "Show long output through less",
+    "gold": "Utilities > Pager Support",
+    "top": "Utilities > Pager Support",
+    "rank": 1
+   },
+   {
+    "q": "Open the user's text editor and get back what they typed",
+    "gold": "Utilities > Launching Editors",
+    "top": "Utilities > Launching Editors",
+    "rank": 1
+   },
+   {
+    "q": "Where should my app store its config files on each OS?",
+    "gold": "Utilities > Finding Application Folders",
+    "top": "Utilities > Finding Application Folders",
+    "rank": 1
+   },
+   {
+    "q": "Display a progress bar while iterating",
+    "gold": "Utilities > Showing Progress Bars",
+    "top": "Utilities > Showing Progress Bars",
+    "rank": 1
+   },
+   {
+    "q": "Turn on tab completion for bash or zsh",
+    "gold": "Shell Completion > Enabling Completion",
+    "top": "Shell Completion",
+    "rank": 2
+   },
+   {
+    "q": "Suggest values for an option when the user presses tab",
+    "gold": "Shell Completion > Overriding Value Completion",
+    "top": "Shell Completion",
+    "rank": null
+   },
+   {
+    "q": "Which exception should I raise to report bad usage?",
+    "gold": "Exception Handling > Which Exceptions Exist?",
+    "top": "Exception Handling",
+    "rank": 4
+   },
+   {
+    "q": "Stop the library from catching exceptions so I can handle them myself",
+    "gold": "Exception Handling > What if I don't want that?",
+    "top": "Quickstart > virtualenv",
+    "rank": 3
+   },
+   {
+    "q": "Arguments with invalid bytes in filenames on Linux",
+    "gold": "Unicode Support > Surrogate Handling",
+    "top": "Arguments > File Path Arguments",
+    "rank": 5
+   }
+  ]
+ },
+ {
+  "name": "TF-IDF",
+  "recall1": 0.4230769230769231,
+  "recall5": 0.8012820512820513,
+  "mrr": 0.5678418803418803,
+  "chapter1": 0.6730769230769231,
+  "ms_per_query": 0.8051819166668431,
+  "per_q": [
+   {
+    "q": "Which Python versions does Flask support?",
+    "gold": "Installation > Python Version",
+    "top": "Installation",
+    "rank": 2
+   },
+   {
+    "q": "How do I make an isolated environment for my project before installing Flask?",
+    "gold": "Installation > Virtual environments > Create an environment",
+    "top": "Installation > Install Flask",
+    "rank": null
+   },
+   {
+    "q": "What packages get pulled in automatically when I install Flask?",
+    "gold": "Installation > Dependencies",
+    "top": "Installation > Install Flask",
+    "rank": 2
+   },
+   {
+    "q": "Turn on the interactive debugger and automatic reloading while developing",
+    "gold": "Quickstart > Debug Mode",
+    "top": "Quickstart > Debug Mode",
+    "rank": 1
+   },
+   {
+    "q": "How do I stop user input from being injected as HTML when I return it?",
+    "gold": "Quickstart > HTML Escaping",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": null
+   },
+   {
+    "q": "Capture part of the URL as an integer argument to my view",
+    "gold": "Quickstart > Routing > Variable Rules",
+    "top": "Patterns for Flask > Using URL Processors",
+    "rank": null
+   },
+   {
+    "q": "Why does a URL with a trailing slash redirect but one without gives 404?",
+    "gold": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "top": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "rank": 1
+   },
+   {
+    "q": "Generate the URL for a view function instead of hard-coding it",
+    "gold": "Quickstart > Routing > URL Building",
+    "top": "Tutorial > Blueprints and Views",
+    "rank": 2
+   },
+   {
+    "q": "Make one route accept both GET and POST",
+    "gold": "Quickstart > Routing > HTTP Methods",
+    "top": "Quickstart > Routing > Variable Rules",
+    "rank": 3
+   },
+   {
+    "q": "How do I read a value a user submitted in a form?",
+    "gold": "Quickstart > Accessing Request Data > The Request Object",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": 5
+   },
+   {
+    "q": "Save a file that a user sent through an HTML form",
+    "gold": "Quickstart > Accessing Request Data > File Uploads",
+    "top": "Quickstart > Accessing Request Data > File Uploads",
+    "rank": 1
+   },
+   {
+    "q": "Read and set cookies on the client",
+    "gold": "Quickstart > Accessing Request Data > Cookies",
+    "top": "Quickstart > Accessing Request Data > Cookies",
+    "rank": 1
+   },
+   {
+    "q": "Send the user somewhere else or abort with an error code",
+    "gold": "Quickstart > Redirects and Errors",
+    "top": "Quickstart > Redirects and Errors",
+    "rank": 1
+   },
+   {
+    "q": "If my view returns a dict, what does Flask do with it?",
+    "gold": "Quickstart > About Responses > APIs with JSON",
+    "top": "Tutorial > Blueprints and Views",
+    "rank": 5
+   },
+   {
+    "q": "Remember who is logged in across requests using a signed cookie",
+    "gold": "Quickstart > Sessions",
+    "top": "Quickstart > Sessions",
+    "rank": 1
+   },
+   {
+    "q": "Show a one-time notice to the user on the next page",
+    "gold": "Quickstart > Message Flashing",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": 5
+   },
+   {
+    "q": "Wrap my app with WSGI middleware like ProxyFix",
+    "gold": "Quickstart > Hooking in WSGI Middleware",
+    "top": "Quickstart > Hooking in WSGI Middleware",
+    "rank": 1
+   },
+   {
+    "q": "How should the files and folders of the tutorial project be organised?",
+    "gold": "Tutorial > Project Layout",
+    "top": "Tutorial",
+    "rank": null
+   },
+   {
+    "q": "Write a create_app function that builds and configures the app",
+    "gold": "Tutorial > Application Setup > The Application Factory",
+    "top": "Deploying to Production > eventlet > Running",
+    "rank": null
+   },
+   {
+    "q": "Open a sqlite connection once per request and close it at the end",
+    "gold": "Tutorial > Define and Access the Database > Connect to the Database",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask",
+    "rank": 3
+   },
+   {
+    "q": "Add a flask init-db command that runs schema.sql",
+    "gold": "Tutorial > Define and Access the Database > Register with the Application",
+    "top": "Tutorial > Define and Access the Database > Initialize the Database File",
+    "rank": null
+   },
+   {
+    "q": "Write the view that signs up a new user and hashes their password",
+    "gold": "Tutorial > Blueprints and Views > The First View: Register",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": 1
+   },
+   {
+    "q": "Decorator that sends anonymous users to the login page",
+    "gold": "Tutorial > Blueprints and Views > Require Authentication in Other Views",
+    "top": "Patterns for Flask > View Decorators > Login Required Decorator",
+    "rank": 3
+   },
+   {
+    "q": "Shared base HTML template that other pages extend in the tutorial",
+    "gold": "Tutorial > Templates > The Base Layout",
+    "top": "Tutorial > Templates > Register",
+    "rank": null
+   },
+   {
+    "q": "Only allow the author of a post to edit it",
+    "gold": "Tutorial > Blog Blueprint > Update",
+    "top": "Tutorial > Blog Blueprint",
+    "rank": 4
+   },
+   {
+    "q": "Describe the project in pyproject.toml so it can be pip installed",
+    "gold": "Tutorial > Make the Project Installable > Describe the Project",
+    "top": "Tutorial > Make the Project Installable > Describe the Project",
+    "rank": 1
+   },
+   {
+    "q": "Measure how much of the code the tests exercise",
+    "gold": "Tutorial > Test Coverage > Running the Tests",
+    "top": "Tutorial > Test Coverage",
+    "rank": 5
+   },
+   {
+    "q": "Generate a random secret key for the production instance",
+    "gold": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "top": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "rank": 1
+   },
+   {
+    "q": "Make a custom Jinja filter that reverses a string",
+    "gold": "Templates > Registering Filters",
+    "top": "Installation > Dependencies",
+    "rank": 2
+   },
+   {
+    "q": "Inject a variable into every template automatically",
+    "gold": "Templates > Context Processors",
+    "top": "Templates > Context Processors",
+    "rank": 1
+   },
+   {
+    "q": "Which variables are available in templates without passing them?",
+    "gold": "Templates > Standard Context",
+    "top": "Templates > Context Processors",
+    "rank": 2
+   },
+   {
+    "q": "Turn off escaping for a block of trusted markup in a template",
+    "gold": "Templates > Controlling Autoescaping",
+    "top": "Quickstart > Rendering Templates",
+    "rank": 2
+   },
+   {
+    "q": "Set up pytest fixtures that create an app and a client",
+    "gold": "Testing Flask Applications > Fixtures",
+    "top": "Testing Flask Applications > Fixtures",
+    "rank": 1
+   },
+   {
+    "q": "Post JSON to an endpoint from a test and check the reply",
+    "gold": "Testing Flask Applications > Sending Requests with the Test Client > JSON Data",
+    "top": "Tutorial > Test Coverage > Factory",
+    "rank": 2
+   },
+   {
+    "q": "Change what is stored in the session before a test request",
+    "gold": "Testing Flask Applications > Accessing and Modifying the Session",
+    "top": "Testing Flask Applications > Accessing and Modifying the Session",
+    "rank": 1
+   },
+   {
+    "q": "Invoke a custom click command from a test",
+    "gold": "Testing Flask Applications > Running Commands with the CLI Runner",
+    "top": "Command Line Interface > Plugins",
+    "rank": 2
+   },
+   {
+    "q": "Report crashes to an error tracking service like Sentry",
+    "gold": "Handling Application Errors > Error Logging Tools",
+    "top": "Handling Application Errors > Error Logging Tools",
+    "rank": 1
+   },
+   {
+    "q": "Register a function that runs when a 404 happens",
+    "gold": "Handling Application Errors > Error Handlers > Registering",
+    "top": "Modular Applications with Blueprints > My First Blueprint",
+    "rank": 3
+   },
+   {
+    "q": "Catch every HTTPException with one handler",
+    "gold": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "top": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "rank": 1
+   },
+   {
+    "q": "Serve a friendly page when something is not found",
+    "gold": "Handling Application Errors > Custom Error Pages",
+    "top": "Handling Application Errors > Custom Error Pages",
+    "rank": 1
+   },
+   {
+    "q": "Respond with a JSON error body instead of HTML for my API",
+    "gold": "Handling Application Errors > Returning API Errors as JSON",
+    "top": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "rank": 3
+   },
+   {
+    "q": "Why should I never run the interactive debugger on a live server?",
+    "gold": "Debugging Application Errors > In Production",
+    "top": "Quickstart > Debug Mode",
+    "rank": null
+   },
+   {
+    "q": "Use my IDE's debugger with the Flask app",
+    "gold": "Debugging Application Errors > External Debuggers",
+    "top": "Debugging Application Errors > In Production",
+    "rank": 2
+   },
+   {
+    "q": "Configure logging with dictConfig before the app is created",
+    "gold": "Logging > Basic Configuration",
+    "top": "Logging > Basic Configuration",
+    "rank": 1
+   },
+   {
+    "q": "Get an email to the admins when an error is logged",
+    "gold": "Logging > Email Errors to Admins",
+    "top": "Handling Application Errors > Logging",
+    "rank": 4
+   },
+   {
+    "q": "Add the requested URL and remote address to each log line",
+    "gold": "Logging > Injecting Request Information",
+    "top": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "rank": 2
+   },
+   {
+    "q": "What does the SESSION_COOKIE_SECURE setting do?",
+    "gold": "Configuration Handling > Builtin Configuration Values",
+    "top": "Configuration Handling > Builtin Configuration Values",
+    "rank": 1
+   },
+   {
+    "q": "Load settings from a TOML or JSON file",
+    "gold": "Configuration Handling > Configuring from Data Files",
+    "top": "Configuration Handling > Configuring from Data Files",
+    "rank": 1
+   },
+   {
+    "q": "Read every FLASK_ prefixed environment variable into config",
+    "gold": "Configuration Handling > Configuring from Environment Variables",
+    "top": "Configuration Handling > Configuring from Environment Variables",
+    "rank": 1
+   },
+   {
+    "q": "Keep separate settings for development and production using classes",
+    "gold": "Configuration Handling > Development / Production",
+    "top": "Handling Application Errors > Debugging",
+    "rank": 2
+   },
+   {
+    "q": "Where should files that change at runtime and shouldn't be in version control live?",
+    "gold": "Configuration Handling > Instance Folders",
+    "top": "Installation",
+    "rank": 2
+   },
+   {
+    "q": "Record which templates were rendered during a test using blinker",
+    "gold": "Signals > Subscribing to Signals",
+    "top": "Signals > Subscribing to Signals",
+    "rank": 1
+   },
+   {
+    "q": "Define my own signal in an extension",
+    "gold": "Signals > Creating Signals",
+    "top": "Signals",
+    "rank": 4
+   },
+   {
+    "q": "Write a view as a class so I can reuse it for several models",
+    "gold": "Class-based Views > Basic Reusable View",
+    "top": "Class-based Views",
+    "rank": 2
+   },
+   {
+    "q": "Are class-based view instances created per request?",
+    "gold": "Class-based Views > View Lifetime and self",
+    "top": "Class-based Views",
+    "rank": 2
+   },
+   {
+    "q": "Build a REST API where get, post and delete are separate methods on a class",
+    "gold": "Class-based Views > Method Dispatching and APIs",
+    "top": "Extensions",
+    "rank": 2
+   },
+   {
+    "q": "Step by step, what happens when a request comes in?",
+    "gold": "Application Structure and Lifecycle > How a Request is Handled",
+    "top": "Tutorial > Keep Developing!",
+    "rank": 2
+   },
+   {
+    "q": "Use current_app in a script that runs outside a request",
+    "gold": "The Application Context > Manually Push a Context",
+    "top": "The Request Context > Manually Push a Context",
+    "rank": 4
+   },
+   {
+    "q": "Where should I keep a database connection for the duration of a request?",
+    "gold": "The Application Context > Storing Data",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask",
+    "rank": 5
+   },
+   {
+    "q": "Run cleanup code after every request even if there was an exception",
+    "gold": "The Request Context > Callbacks and Errors > Teardown Callbacks",
+    "top": "Class-based Views > View Lifetime and self",
+    "rank": 4
+   },
+   {
+    "q": "Get the real object behind the request proxy",
+    "gold": "The Request Context > Notes On Proxies",
+    "top": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "rank": 3
+   },
+   {
+    "q": "Put a set of views under a common /admin prefix",
+    "gold": "Modular Applications with Blueprints > Registering Blueprints",
+    "top": "Patterns for Flask > Application Factories > Basic Factories",
+    "rank": null
+   },
+   {
+    "q": "Register a blueprint inside another blueprint",
+    "gold": "Modular Applications with Blueprints > Nesting Blueprints",
+    "top": "Modular Applications with Blueprints > The Concept of Blueprints",
+    "rank": 2
+   },
+   {
+    "q": "Give a blueprint its own templates folder",
+    "gold": "Modular Applications with Blueprints > Blueprint Resources > Templates",
+    "top": "Modular Applications with Blueprints > Blueprint Resources",
+    "rank": 4
+   },
+   {
+    "q": "How do I find packages that add features to Flask?",
+    "gold": "Extensions > Finding Extensions",
+    "top": "Extensions",
+    "rank": 2
+   },
+   {
+    "q": "How does the flask command figure out where my app is?",
+    "gold": "Command Line Interface > Application Discovery",
+    "top": "Command Line Interface > Plugins",
+    "rank": null
+   },
+   {
+    "q": "Load FLASK_APP from a .env file automatically",
+    "gold": "Command Line Interface > Environment Variables From dotenv",
+    "top": "Command Line Interface > Environment Variables From dotenv",
+    "rank": 1
+   },
+   {
+    "q": "Add my own subcommand to the flask CLI",
+    "gold": "Command Line Interface > Custom Commands",
+    "top": "Command Line Interface > Custom Commands > Application Context",
+    "rank": 2
+   },
+   {
+    "q": "Set up a run configuration for Flask in PyCharm",
+    "gold": "Command Line Interface > PyCharm Integration",
+    "top": "Command Line Interface > PyCharm Integration",
+    "rank": 1
+   },
+   {
+    "q": "The dev server says the port is already taken",
+    "gold": "Development Server > Command Line > Address already in use",
+    "top": "Development Server > Command Line > Address already in use",
+    "rank": 1
+   },
+   {
+    "q": "Simulate a request in a Python shell to poke at request data",
+    "gold": "Working with the Shell > Creating a Request Context",
+    "top": "The Request Context > Manually Push a Context",
+    "rank": null
+   },
+   {
+    "q": "Serve two separate Flask apps under different URL paths in one process",
+    "gold": "Patterns for Flask > Application Dispatching > Dispatch by Path",
+    "top": "Patterns for Flask > Single-Page Applications",
+    "rank": null
+   },
+   {
+    "q": "Initialise an extension without binding it to a specific app object",
+    "gold": "Patterns for Flask > Application Factories > Factories & Extensions",
+    "top": "Patterns for Flask > Background Tasks with Celery > Application Factory",
+    "rank": 4
+   },
+   {
+    "q": "Run slow jobs in the background with a task queue",
+    "gold": "Patterns for Flask > Background Tasks with Celery",
+    "top": "Patterns for Flask > Background Tasks with Celery",
+    "rank": 1
+   },
+   {
+    "q": "Check whether a Celery job has finished and get its return value",
+    "gold": "Patterns for Flask > Background Tasks with Celery > Getting Results",
+    "top": "Patterns for Flask > Background Tasks with Celery > Getting Results",
+    "rank": 1
+   },
+   {
+    "q": "Change the response from inside a view before it is created, like setting a cookie later",
+    "gold": "Patterns for Flask > Deferred Request Callbacks",
+    "top": "Quickstart > About Responses",
+    "rank": 4
+   },
+   {
+    "q": "Show a little icon in the browser tab for my site",
+    "gold": "Patterns for Flask > Adding a favicon",
+    "top": "Patterns for Flask > Adding a favicon",
+    "rank": 1
+   },
+   {
+    "q": "Limit the size of uploaded files",
+    "gold": "Patterns for Flask > Uploading Files > Improving Uploads",
+    "top": "Patterns for Flask > Adding a favicon > See also",
+    "rank": 2
+   },
+   {
+    "q": "Show error and info flash messages with different styles",
+    "gold": "Patterns for Flask > Message Flashing > Flashing With Categories",
+    "top": "Patterns for Flask > Message Flashing > Flashing With Categories",
+    "rank": 1
+   },
+   {
+    "q": "Call my Flask endpoint from browser JavaScript and send JSON",
+    "gold": "Patterns for Flask > JavaScript, fetch, and JSON > Making a Request with fetch",
+    "top": "Testing Flask Applications > Sending Requests with the Test Client > JSON Data",
+    "rank": 3
+   },
+   {
+    "q": "Import views only when they are first used to speed up startup",
+    "gold": "Patterns for Flask > Lazily Loading Views",
+    "top": "Patterns for Flask > Lazily Loading Views > Converting to Centralized URL Map",
+    "rank": null
+   },
+   {
+    "q": "My proxy only allows GET and POST; how do I send PATCH?",
+    "gold": "Patterns for Flask > Adding HTTP Method Overrides",
+    "top": "Patterns for Flask > Adding HTTP Method Overrides",
+    "rank": 1
+   },
+   {
+    "q": "Use a document database with an ODM in Flask",
+    "gold": "Patterns for Flask > MongoDB with MongoEngine",
+    "top": "Patterns for Flask > MongoDB with MongoEngine",
+    "rank": 1
+   },
+   {
+    "q": "Turn my single module app into a package as it grows",
+    "gold": "Patterns for Flask > Large Applications as Packages > Simple Packages",
+    "top": "Deploying to Production > Waitress > Running",
+    "rank": null
+   },
+   {
+    "q": "Compute a hash of the raw request body as it is read",
+    "gold": "Patterns for Flask > Request Content Checksums",
+    "top": "Patterns for Flask > JavaScript, fetch, and JSON > Receiving JSON in Views",
+    "rank": 3
+   },
+   {
+    "q": "Serve a React build where every unknown path returns index.html",
+    "gold": "Patterns for Flask > Single-Page Applications",
+    "top": "Patterns for Flask > Single-Page Applications",
+    "rank": 1
+   },
+   {
+    "q": "Define models with the ORM declarative base without the extension",
+    "gold": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "top": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "rank": 1
+   },
+   {
+    "q": "Helper that runs a query and returns rows as dictionaries with sqlite3",
+    "gold": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying",
+    "top": "Tutorial > Define and Access the Database > Connect to the Database",
+    "rank": 2
+   },
+   {
+    "q": "Send a large CSV to the client piece by piece with a generator",
+    "gold": "Patterns for Flask > Streaming Contents > Basic Usage",
+    "top": "Patterns for Flask > Streaming Contents > Basic Usage",
+    "rank": 1
+   },
+   {
+    "q": "Child page that overrides blocks of a parent template",
+    "gold": "Patterns for Flask > Template Inheritance > Child Template",
+    "top": "Patterns for Flask > Template Inheritance > Child Template",
+    "rank": 1
+   },
+   {
+    "q": "Put the language code in every URL like /de/about",
+    "gold": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "top": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "rank": 1
+   },
+   {
+    "q": "Write a decorator that caches a view's output",
+    "gold": "Patterns for Flask > View Decorators > Caching Decorator",
+    "top": "Patterns for Flask > View Decorators > Caching Decorator",
+    "rank": 1
+   },
+   {
+    "q": "Validate a registration form with WTForms in the view",
+    "gold": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "top": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "rank": 1
+   },
+   {
+    "q": "Protect forms against cross-site request forgery",
+    "gold": "Security Considerations > Cross-Site Request Forgery (CSRF)",
+    "top": "Security Considerations > Cross-Site Scripting (XSS)",
+    "rank": 2
+   },
+   {
+    "q": "Tell browsers to only connect over HTTPS in future",
+    "gold": "Security Considerations > Security Headers > HTTP Strict Transport Security (HSTS)",
+    "top": "Security Considerations > Security Headers > HTTP Public Key Pinning (HPKP)",
+    "rank": 2
+   },
+   {
+    "q": "Stop other sites from embedding my pages in an iframe",
+    "gold": "Security Considerations > Security Headers > X-Frame-Options",
+    "top": "Security Considerations > Security Headers > X-Frame-Options",
+    "rank": 1
+   },
+   {
+    "q": "Restrict where scripts and styles can load from",
+    "gold": "Security Considerations > Security Headers > Content Security Policy (CSP)",
+    "top": "Command Line Interface > Custom Scripts",
+    "rank": null
+   },
+   {
+    "q": "Run the app with gunicorn and four worker processes",
+    "gold": "Deploying to Production > Gunicorn > Running",
+    "top": "Deploying to Production > Gunicorn > Running",
+    "rank": 1
+   },
+   {
+    "q": "Pure-Python production WSGI server that works on Windows",
+    "gold": "Deploying to Production > Waitress",
+    "top": "Deploying to Production > Waitress",
+    "rank": 1
+   },
+   {
+    "q": "Configure nginx as a reverse proxy in front of the app",
+    "gold": "Deploying to Production > nginx > Configuration",
+    "top": "Deploying to Production > gevent > Binding Externally",
+    "rank": null
+   },
+   {
+    "q": "My app sees the proxy's IP instead of the client's, how do I fix url_for and remote_addr?",
+    "gold": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "top": "Quickstart > Deploying to a Web Server",
+    "rank": null
+   },
+   {
+    "q": "Serve the Flask app from Apache with the mod_wsgi module",
+    "gold": "Deploying to Production > mod_wsgi",
+    "top": "Deploying to Production > mod_wsgi",
+    "rank": 1
+   },
+   {
+    "q": "Does making views async make Flask faster?",
+    "gold": "Using async and await > Performance",
+    "top": "Using async and await > Performance",
+    "rank": 1
+   },
+   {
+    "q": "When should I use Quart instead of Flask?",
+    "gold": "Using async and await > When to use Quart instead",
+    "top": "Using async and await > When to use Quart instead",
+    "rank": 1
+   },
+   {
+    "q": "Why does Flask make you create an explicit app object instead of a global one?",
+    "gold": "Design Decisions in Flask > The Explicit Application Object",
+    "top": "Quickstart > Accessing Request Data",
+    "rank": 4
+   },
+   {
+    "q": "What does the word micro in microframework actually mean?",
+    "gold": "Design Decisions in Flask > What does \"micro\" mean?",
+    "top": "Design Decisions in Flask > What does \"micro\" mean?",
+    "rank": 1
+   },
+   {
+    "q": "What should I call my extension package on PyPI?",
+    "gold": "Flask Extension Development > Naming",
+    "top": "Extensions > Finding Extensions",
+    "rank": null
+   },
+   {
+    "q": "Support init_app so my extension works with the factory pattern",
+    "gold": "Flask Extension Development > The Extension Class and Initialization",
+    "top": "Flask Extension Development > The Extension Class and Initialization",
+    "rank": 1
+   },
+   {
+    "q": "Why choose this library over argparse?",
+    "gold": "Why Click? > Why not Argparse?",
+    "top": "Why Click? > Why not Argparse?",
+    "rank": 1
+   },
+   {
+    "q": "Print text in a way that works on every terminal and encoding",
+    "gold": "Quickstart > Echoing",
+    "top": "Unicode Support",
+    "rank": null
+   },
+   {
+    "q": "Group several commands under one entry point",
+    "gold": "Quickstart > Nesting Commands",
+    "top": "Quickstart > Nesting Commands",
+    "rank": 1
+   },
+   {
+    "q": "Expose my CLI as a console script when the package is installed",
+    "gold": "Setuptools Integration > Introduction",
+    "top": "Setuptools Integration > Testing The Script",
+    "rank": 2
+   },
+   {
+    "q": "What is the difference between an option and an argument?",
+    "gold": "Parameters > Differences",
+    "top": "Parameters",
+    "rank": null
+   },
+   {
+    "q": "Write a custom type that converts input and reports bad values",
+    "gold": "Parameters > Implementing Custom Types",
+    "top": "Parameters > Implementing Custom Types",
+    "rank": 1
+   },
+   {
+    "q": "Accept an option that takes exactly two numbers",
+    "gold": "Options > Multi Value Options",
+    "top": "Parameters > Differences",
+    "rank": 4
+   },
+   {
+    "q": "Let the user pass --tag several times and collect them",
+    "gold": "Options > Multiple Options",
+    "top": "Utilities > Pager Support",
+    "rank": null
+   },
+   {
+    "q": "Support -vvv for increasing verbosity",
+    "gold": "Options > Counting",
+    "top": "Options > Counting",
+    "rank": 1
+   },
+   {
+    "q": "Make a --shout/--no-shout on-off switch",
+    "gold": "Options > Boolean Flags",
+    "top": "Options > Boolean Flags",
+    "rank": 1
+   },
+   {
+    "q": "Restrict an option to one of a few allowed strings",
+    "gold": "Options > Choice Options",
+    "top": "Parameters",
+    "rank": null
+   },
+   {
+    "q": "Ask for a password with hidden input and confirmation",
+    "gold": "Options > Password Prompts",
+    "top": "Options > Password Prompts",
+    "rank": 1
+   },
+   {
+    "q": "Make --version exit immediately before other options are processed",
+    "gold": "Options > Callbacks and Eager Options",
+    "top": "Options > Callbacks and Eager Options",
+    "rank": 1
+   },
+   {
+    "q": "Add a --yes flag to skip the are-you-sure question for dangerous commands",
+    "gold": "Options > Yes Parameters",
+    "top": "Options > Yes Parameters",
+    "rank": 1
+   },
+   {
+    "q": "Read an option's value from an environment variable with a prefix",
+    "gold": "Options > Values from Environment Variables",
+    "top": "Arguments > Environment Variables",
+    "rank": 3
+   },
+   {
+    "q": "Clamp a number to a minimum and maximum",
+    "gold": "Options > Range Options",
+    "top": "Options > Range Options",
+    "rank": 1
+   },
+   {
+    "q": "Accept any number of filenames as positional parameters",
+    "gold": "Arguments > Variadic Arguments",
+    "top": "Parameters > Differences",
+    "rank": 3
+   },
+   {
+    "q": "Take a file argument that can also be - for stdin",
+    "gold": "Arguments > File Arguments",
+    "top": "Arguments > File Arguments",
+    "rank": 1
+   },
+   {
+    "q": "Pass an argument that starts with a dash without it being treated as an option",
+    "gold": "Arguments > Option-Like Arguments",
+    "top": "Options > Name Your Options",
+    "rank": 2
+   },
+   {
+    "q": "Share an object between a group and its subcommands",
+    "gold": "Commands and Groups > Nested Handling and Contexts",
+    "top": "Commands and Groups > Group Invocation Without Command",
+    "rank": null
+   },
+   {
+    "q": "Run the group callback even when no subcommand is given",
+    "gold": "Commands and Groups > Group Invocation Without Command",
+    "top": "Commands and Groups > Callback Invocation",
+    "rank": null
+   },
+   {
+    "q": "Load subcommands dynamically from files in a folder",
+    "gold": "Commands and Groups > Custom Multi Commands",
+    "top": "Complex Applications > Lazily Loading Subcommands",
+    "rank": 3
+   },
+   {
+    "q": "Run several subcommands in one invocation",
+    "gold": "Commands and Groups > Multi Command Chaining",
+    "top": "Complex Applications > Lazily Loading Subcommands > What triggers Lazy Loading?",
+    "rank": null
+   },
+   {
+    "q": "Set default values for options from a config file via the context",
+    "gold": "Commands and Groups > Context Defaults",
+    "top": "Options > Multiple Values from Environment Values",
+    "rank": null
+   },
+   {
+    "q": "Ask the user yes or no before continuing",
+    "gold": "User Input Prompts > Confirmation Prompts",
+    "top": "User Input Prompts > Input Prompts",
+    "rank": 2
+   },
+   {
+    "q": "Write help text for my command using the docstring",
+    "gold": "Documenting Scripts > Help Texts",
+    "top": "Documenting Scripts > Help Texts",
+    "rank": 1
+   },
+   {
+    "q": "Keep my example output from being re-wrapped in help",
+    "gold": "Documenting Scripts > Preventing Rewrapping",
+    "top": "Documenting Scripts > Truncating Help Texts",
+    "rank": 3
+   },
+   {
+    "q": "Use -h as well as --help",
+    "gold": "Documenting Scripts > Help Parameter Customization",
+    "top": "Exception Handling > Where are Errors Handled?",
+    "rank": 3
+   },
+   {
+    "q": "Build a tool with subcommands like git's clone and commit",
+    "gold": "Complex Applications > Building a Git Clone",
+    "top": "Complex Applications > Building a Git Clone",
+    "rank": 1
+   },
+   {
+    "q": "Import subcommand modules only when that subcommand runs",
+    "gold": "Complex Applications > Lazily Loading Subcommands",
+    "top": "Complex Applications > Lazily Loading Subcommands",
+    "rank": 1
+   },
+   {
+    "q": "Let users type a shorter prefix of a command name",
+    "gold": "Advanced Patterns > Command Aliases",
+    "top": "Options > Dynamic Defaults for Prompts",
+    "rank": null
+   },
+   {
+    "q": "Call another command from inside a command",
+    "gold": "Advanced Patterns > Invoking Other Commands",
+    "top": "Advanced Patterns > Invoking Other Commands",
+    "rank": 1
+   },
+   {
+    "q": "Pass options I don't recognise through to another program",
+    "gold": "Advanced Patterns > Forwarding Unknown Options",
+    "top": "Commands and Groups > Passing Parameters",
+    "rank": null
+   },
+   {
+    "q": "Close a database connection when the command finishes",
+    "gold": "Advanced Patterns > Managing Resources",
+    "top": "Advanced Patterns > Managing Resources",
+    "rank": 1
+   },
+   {
+    "q": "Was this value typed by the user or did it come from the default?",
+    "gold": "Advanced Patterns > Detecting the Source of a Parameter",
+    "top": "Options > Dynamic Defaults for Prompts",
+    "rank": null
+   },
+   {
+    "q": "Invoke my CLI in a unit test and check the exit code and output",
+    "gold": "Testing Click Applications > Basic Testing",
+    "top": "Exception Handling > Where are Errors Handled?",
+    "rank": 2
+   },
+   {
+    "q": "Run a test that writes files inside a temporary directory",
+    "gold": "Testing Click Applications > File System Isolation",
+    "top": "Testing Click Applications > File System Isolation",
+    "rank": 1
+   },
+   {
+    "q": "Feed text to stdin during a test",
+    "gold": "Testing Click Applications > Input Streams",
+    "top": "Testing Click Applications",
+    "rank": 4
+   },
+   {
+    "q": "Print coloured and bold text in the terminal",
+    "gold": "Utilities > ANSI Colors",
+    "top": "Utilities > ANSI Colors",
+    "rank": 1
+   },
+   {
+    "q": "Show long output through less",
+    "gold": "Utilities > Pager Support",
+    "top": "Utilities > Pager Support",
+    "rank": 1
+   },
+   {
+    "q": "Open the user's text editor and get back what they typed",
+    "gold": "Utilities > Launching Editors",
+    "top": "Utilities > Launching Editors",
+    "rank": 1
+   },
+   {
+    "q": "Where should my app store its config files on each OS?",
+    "gold": "Utilities > Finding Application Folders",
+    "top": "Utilities > Finding Application Folders",
+    "rank": 1
+   },
+   {
+    "q": "Display a progress bar while iterating",
+    "gold": "Utilities > Showing Progress Bars",
+    "top": "Utilities > Showing Progress Bars",
+    "rank": 1
+   },
+   {
+    "q": "Turn on tab completion for bash or zsh",
+    "gold": "Shell Completion > Enabling Completion",
+    "top": "Shell Completion",
+    "rank": 2
+   },
+   {
+    "q": "Suggest values for an option when the user presses tab",
+    "gold": "Shell Completion > Overriding Value Completion",
+    "top": "Shell Completion",
+    "rank": null
+   },
+   {
+    "q": "Which exception should I raise to report bad usage?",
+    "gold": "Exception Handling > Which Exceptions Exist?",
+    "top": "Exception Handling",
+    "rank": 4
+   },
+   {
+    "q": "Stop the library from catching exceptions so I can handle them myself",
+    "gold": "Exception Handling > What if I don't want that?",
+    "top": "Exception Handling",
+    "rank": 4
+   },
+   {
+    "q": "Arguments with invalid bytes in filenames on Linux",
+    "gold": "Unicode Support > Surrogate Handling",
+    "top": "Arguments > File Path Arguments",
+    "rank": null
+   }
+  ]
+ },
+ {
+  "name": "Dense (LSA)",
+  "recall1": 0.4358974358974359,
+  "recall5": 0.8012820512820513,
+  "mrr": 0.572542735042735,
+  "chapter1": 0.717948717948718,
+  "ms_per_query": 0.7919128397435753,
+  "per_q": [
+   {
+    "q": "Which Python versions does Flask support?",
+    "gold": "Installation > Python Version",
+    "top": "Installation > Python Version",
+    "rank": 1
+   },
+   {
+    "q": "How do I make an isolated environment for my project before installing Flask?",
+    "gold": "Installation > Virtual environments > Create an environment",
+    "top": "Tutorial > Make the Project Installable",
+    "rank": null
+   },
+   {
+    "q": "What packages get pulled in automatically when I install Flask?",
+    "gold": "Installation > Dependencies",
+    "top": "Installation > Install Flask",
+    "rank": null
+   },
+   {
+    "q": "Turn on the interactive debugger and automatic reloading while developing",
+    "gold": "Quickstart > Debug Mode",
+    "top": "Debugging Application Errors > External Debuggers",
+    "rank": 3
+   },
+   {
+    "q": "How do I stop user input from being injected as HTML when I return it?",
+    "gold": "Quickstart > HTML Escaping",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": 4
+   },
+   {
+    "q": "Capture part of the URL as an integer argument to my view",
+    "gold": "Quickstart > Routing > Variable Rules",
+    "top": "Tutorial > Blueprints and Views",
+    "rank": 4
+   },
+   {
+    "q": "Why does a URL with a trailing slash redirect but one without gives 404?",
+    "gold": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "top": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "rank": 1
+   },
+   {
+    "q": "Generate the URL for a view function instead of hard-coding it",
+    "gold": "Quickstart > Routing > URL Building",
+    "top": "Quickstart > Routing > URL Building",
+    "rank": 1
+   },
+   {
+    "q": "Make one route accept both GET and POST",
+    "gold": "Quickstart > Routing > HTTP Methods",
+    "top": "Quickstart > Routing > Variable Rules",
+    "rank": 2
+   },
+   {
+    "q": "How do I read a value a user submitted in a form?",
+    "gold": "Quickstart > Accessing Request Data > The Request Object",
+    "top": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "rank": 4
+   },
+   {
+    "q": "Save a file that a user sent through an HTML form",
+    "gold": "Quickstart > Accessing Request Data > File Uploads",
+    "top": "Quickstart > Accessing Request Data > File Uploads",
+    "rank": 1
+   },
+   {
+    "q": "Read and set cookies on the client",
+    "gold": "Quickstart > Accessing Request Data > Cookies",
+    "top": "Quickstart > Accessing Request Data > Cookies",
+    "rank": 1
+   },
+   {
+    "q": "Send the user somewhere else or abort with an error code",
+    "gold": "Quickstart > Redirects and Errors",
+    "top": "Handling Application Errors > Custom Error Pages",
+    "rank": 2
+   },
+   {
+    "q": "If my view returns a dict, what does Flask do with it?",
+    "gold": "Quickstart > About Responses > APIs with JSON",
+    "top": "Quickstart > About Responses",
+    "rank": 4
+   },
+   {
+    "q": "Remember who is logged in across requests using a signed cookie",
+    "gold": "Quickstart > Sessions",
+    "top": "Quickstart > Sessions",
+    "rank": 1
+   },
+   {
+    "q": "Show a one-time notice to the user on the next page",
+    "gold": "Quickstart > Message Flashing",
+    "top": "Tutorial > Keep Developing!",
+    "rank": null
+   },
+   {
+    "q": "Wrap my app with WSGI middleware like ProxyFix",
+    "gold": "Quickstart > Hooking in WSGI Middleware",
+    "top": "Quickstart > Hooking in WSGI Middleware",
+    "rank": 1
+   },
+   {
+    "q": "How should the files and folders of the tutorial project be organised?",
+    "gold": "Tutorial > Project Layout",
+    "top": "Tutorial",
+    "rank": 3
+   },
+   {
+    "q": "Write a create_app function that builds and configures the app",
+    "gold": "Tutorial > Application Setup > The Application Factory",
+    "top": "Deploying to Production > gevent > Running",
+    "rank": null
+   },
+   {
+    "q": "Open a sqlite connection once per request and close it at the end",
+    "gold": "Tutorial > Define and Access the Database > Connect to the Database",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask",
+    "rank": 3
+   },
+   {
+    "q": "Add a flask init-db command that runs schema.sql",
+    "gold": "Tutorial > Define and Access the Database > Register with the Application",
+    "top": "Tutorial > Define and Access the Database > Create the Tables",
+    "rank": 5
+   },
+   {
+    "q": "Write the view that signs up a new user and hashes their password",
+    "gold": "Tutorial > Blueprints and Views > The First View: Register",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": 1
+   },
+   {
+    "q": "Decorator that sends anonymous users to the login page",
+    "gold": "Tutorial > Blueprints and Views > Require Authentication in Other Views",
+    "top": "Patterns for Flask > View Decorators > Login Required Decorator",
+    "rank": 3
+   },
+   {
+    "q": "Shared base HTML template that other pages extend in the tutorial",
+    "gold": "Tutorial > Templates > The Base Layout",
+    "top": "Patterns for Flask > Template Inheritance > Child Template",
+    "rank": null
+   },
+   {
+    "q": "Only allow the author of a post to edit it",
+    "gold": "Tutorial > Blog Blueprint > Update",
+    "top": "Tutorial > Blog Blueprint",
+    "rank": 5
+   },
+   {
+    "q": "Describe the project in pyproject.toml so it can be pip installed",
+    "gold": "Tutorial > Make the Project Installable > Describe the Project",
+    "top": "Tutorial > Make the Project Installable > Describe the Project",
+    "rank": 1
+   },
+   {
+    "q": "Measure how much of the code the tests exercise",
+    "gold": "Tutorial > Test Coverage > Running the Tests",
+    "top": "Tutorial > Test Coverage",
+    "rank": 5
+   },
+   {
+    "q": "Generate a random secret key for the production instance",
+    "gold": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "top": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "rank": 1
+   },
+   {
+    "q": "Make a custom Jinja filter that reverses a string",
+    "gold": "Templates > Registering Filters",
+    "top": "Installation > Dependencies",
+    "rank": 3
+   },
+   {
+    "q": "Inject a variable into every template automatically",
+    "gold": "Templates > Context Processors",
+    "top": "Templates > Context Processors",
+    "rank": 1
+   },
+   {
+    "q": "Which variables are available in templates without passing them?",
+    "gold": "Templates > Standard Context",
+    "top": "Templates > Standard Context",
+    "rank": 1
+   },
+   {
+    "q": "Turn off escaping for a block of trusted markup in a template",
+    "gold": "Templates > Controlling Autoescaping",
+    "top": "Quickstart > Rendering Templates",
+    "rank": 2
+   },
+   {
+    "q": "Set up pytest fixtures that create an app and a client",
+    "gold": "Testing Flask Applications > Fixtures",
+    "top": "Testing Flask Applications > Fixtures",
+    "rank": 1
+   },
+   {
+    "q": "Post JSON to an endpoint from a test and check the reply",
+    "gold": "Testing Flask Applications > Sending Requests with the Test Client > JSON Data",
+    "top": "Testing Flask Applications > Sending Requests with the Test Client > JSON Data",
+    "rank": 1
+   },
+   {
+    "q": "Change what is stored in the session before a test request",
+    "gold": "Testing Flask Applications > Accessing and Modifying the Session",
+    "top": "Testing Flask Applications > Accessing and Modifying the Session",
+    "rank": 1
+   },
+   {
+    "q": "Invoke a custom click command from a test",
+    "gold": "Testing Flask Applications > Running Commands with the CLI Runner",
+    "top": "Testing Flask Applications > Running Commands with the CLI Runner",
+    "rank": 1
+   },
+   {
+    "q": "Report crashes to an error tracking service like Sentry",
+    "gold": "Handling Application Errors > Error Logging Tools",
+    "top": "Handling Application Errors > Error Logging Tools",
+    "rank": 1
+   },
+   {
+    "q": "Register a function that runs when a 404 happens",
+    "gold": "Handling Application Errors > Error Handlers > Registering",
+    "top": "Modular Applications with Blueprints > Blueprint Error Handlers",
+    "rank": 5
+   },
+   {
+    "q": "Catch every HTTPException with one handler",
+    "gold": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "top": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "rank": 1
+   },
+   {
+    "q": "Serve a friendly page when something is not found",
+    "gold": "Handling Application Errors > Custom Error Pages",
+    "top": "Patterns for Flask > Single-Page Applications",
+    "rank": 3
+   },
+   {
+    "q": "Respond with a JSON error body instead of HTML for my API",
+    "gold": "Handling Application Errors > Returning API Errors as JSON",
+    "top": "Patterns for Flask > JavaScript, fetch, and JSON > Receiving JSON in Views",
+    "rank": null
+   },
+   {
+    "q": "Why should I never run the interactive debugger on a live server?",
+    "gold": "Debugging Application Errors > In Production",
+    "top": "Debugging Application Errors > The Built-In Debugger",
+    "rank": null
+   },
+   {
+    "q": "Use my IDE's debugger with the Flask app",
+    "gold": "Debugging Application Errors > External Debuggers",
+    "top": "Debugging Application Errors > In Production",
+    "rank": 3
+   },
+   {
+    "q": "Configure logging with dictConfig before the app is created",
+    "gold": "Logging > Basic Configuration",
+    "top": "Logging > Basic Configuration",
+    "rank": 1
+   },
+   {
+    "q": "Get an email to the admins when an error is logged",
+    "gold": "Logging > Email Errors to Admins",
+    "top": "Handling Application Errors > Logging",
+    "rank": 3
+   },
+   {
+    "q": "Add the requested URL and remote address to each log line",
+    "gold": "Logging > Injecting Request Information",
+    "top": "Logging > Other Libraries > Werkzeug",
+    "rank": 2
+   },
+   {
+    "q": "What does the SESSION_COOKIE_SECURE setting do?",
+    "gold": "Configuration Handling > Builtin Configuration Values",
+    "top": "Command Line Interface > Environment Variables From dotenv",
+    "rank": 3
+   },
+   {
+    "q": "Load settings from a TOML or JSON file",
+    "gold": "Configuration Handling > Configuring from Data Files",
+    "top": "Configuration Handling > Configuring from Data Files",
+    "rank": 1
+   },
+   {
+    "q": "Read every FLASK_ prefixed environment variable into config",
+    "gold": "Configuration Handling > Configuring from Environment Variables",
+    "top": "Configuration Handling > Configuring from Environment Variables",
+    "rank": 1
+   },
+   {
+    "q": "Keep separate settings for development and production using classes",
+    "gold": "Configuration Handling > Development / Production",
+    "top": "Configuration Handling > Development / Production",
+    "rank": 1
+   },
+   {
+    "q": "Where should files that change at runtime and shouldn't be in version control live?",
+    "gold": "Configuration Handling > Instance Folders",
+    "top": "Installation",
+    "rank": null
+   },
+   {
+    "q": "Record which templates were rendered during a test using blinker",
+    "gold": "Signals > Subscribing to Signals",
+    "top": "Signals > Subscribing to Signals",
+    "rank": 1
+   },
+   {
+    "q": "Define my own signal in an extension",
+    "gold": "Signals > Creating Signals",
+    "top": "Signals > Core Signals",
+    "rank": 4
+   },
+   {
+    "q": "Write a view as a class so I can reuse it for several models",
+    "gold": "Class-based Views > Basic Reusable View",
+    "top": "Class-based Views > View Lifetime and self",
+    "rank": 2
+   },
+   {
+    "q": "Are class-based view instances created per request?",
+    "gold": "Class-based Views > View Lifetime and self",
+    "top": "Class-based Views",
+    "rank": 2
+   },
+   {
+    "q": "Build a REST API where get, post and delete are separate methods on a class",
+    "gold": "Class-based Views > Method Dispatching and APIs",
+    "top": "Class-based Views > Method Dispatching and APIs",
+    "rank": 1
+   },
+   {
+    "q": "Step by step, what happens when a request comes in?",
+    "gold": "Application Structure and Lifecycle > How a Request is Handled",
+    "top": "Application Structure and Lifecycle",
+    "rank": 5
+   },
+   {
+    "q": "Use current_app in a script that runs outside a request",
+    "gold": "The Application Context > Manually Push a Context",
+    "top": "The Application Context > Manually Push a Context",
+    "rank": 1
+   },
+   {
+    "q": "Where should I keep a database connection for the duration of a request?",
+    "gold": "The Application Context > Storing Data",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask",
+    "rank": null
+   },
+   {
+    "q": "Run cleanup code after every request even if there was an exception",
+    "gold": "The Request Context > Callbacks and Errors > Teardown Callbacks",
+    "top": "The Request Context > Callbacks and Errors",
+    "rank": 2
+   },
+   {
+    "q": "Get the real object behind the request proxy",
+    "gold": "The Request Context > Notes On Proxies",
+    "top": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "rank": 2
+   },
+   {
+    "q": "Put a set of views under a common /admin prefix",
+    "gold": "Modular Applications with Blueprints > Registering Blueprints",
+    "top": "Patterns for Flask > Application Factories > Basic Factories",
+    "rank": null
+   },
+   {
+    "q": "Register a blueprint inside another blueprint",
+    "gold": "Modular Applications with Blueprints > Nesting Blueprints",
+    "top": "Modular Applications with Blueprints > The Concept of Blueprints",
+    "rank": null
+   },
+   {
+    "q": "Give a blueprint its own templates folder",
+    "gold": "Modular Applications with Blueprints > Blueprint Resources > Templates",
+    "top": "Modular Applications with Blueprints > Blueprint Resources",
+    "rank": 3
+   },
+   {
+    "q": "How do I find packages that add features to Flask?",
+    "gold": "Extensions > Finding Extensions",
+    "top": "Extensions",
+    "rank": 2
+   },
+   {
+    "q": "How does the flask command figure out where my app is?",
+    "gold": "Command Line Interface > Application Discovery",
+    "top": "Command Line Interface > Custom Commands > Application Context",
+    "rank": null
+   },
+   {
+    "q": "Load FLASK_APP from a .env file automatically",
+    "gold": "Command Line Interface > Environment Variables From dotenv",
+    "top": "Command Line Interface > Environment Variables From dotenv",
+    "rank": 1
+   },
+   {
+    "q": "Add my own subcommand to the flask CLI",
+    "gold": "Command Line Interface > Custom Commands",
+    "top": "Command Line Interface > Custom Commands > Application Context",
+    "rank": 2
+   },
+   {
+    "q": "Set up a run configuration for Flask in PyCharm",
+    "gold": "Command Line Interface > PyCharm Integration",
+    "top": "Configuration Handling > Debug Mode",
+    "rank": 2
+   },
+   {
+    "q": "The dev server says the port is already taken",
+    "gold": "Development Server > Command Line > Address already in use",
+    "top": "Development Server > Command Line > Address already in use",
+    "rank": 1
+   },
+   {
+    "q": "Simulate a request in a Python shell to poke at request data",
+    "gold": "Working with the Shell > Creating a Request Context",
+    "top": "Command Line Interface > Open a Shell",
+    "rank": null
+   },
+   {
+    "q": "Serve two separate Flask apps under different URL paths in one process",
+    "gold": "Patterns for Flask > Application Dispatching > Dispatch by Path",
+    "top": "Patterns for Flask > Single-Page Applications",
+    "rank": null
+   },
+   {
+    "q": "Initialise an extension without binding it to a specific app object",
+    "gold": "Patterns for Flask > Application Factories > Factories & Extensions",
+    "top": "Extensions > Finding Extensions",
+    "rank": 2
+   },
+   {
+    "q": "Run slow jobs in the background with a task queue",
+    "gold": "Patterns for Flask > Background Tasks with Celery",
+    "top": "Patterns for Flask > Background Tasks with Celery",
+    "rank": 1
+   },
+   {
+    "q": "Check whether a Celery job has finished and get its return value",
+    "gold": "Patterns for Flask > Background Tasks with Celery > Getting Results",
+    "top": "Patterns for Flask > Background Tasks with Celery > Calling Tasks",
+    "rank": 2
+   },
+   {
+    "q": "Change the response from inside a view before it is created, like setting a cookie later",
+    "gold": "Patterns for Flask > Deferred Request Callbacks",
+    "top": "Patterns for Flask > Deferred Request Callbacks",
+    "rank": 1
+   },
+   {
+    "q": "Show a little icon in the browser tab for my site",
+    "gold": "Patterns for Flask > Adding a favicon",
+    "top": "Patterns for Flask > Adding a favicon",
+    "rank": 1
+   },
+   {
+    "q": "Limit the size of uploaded files",
+    "gold": "Patterns for Flask > Uploading Files > Improving Uploads",
+    "top": "Patterns for Flask > Uploading Files > An Easier Solution",
+    "rank": 2
+   },
+   {
+    "q": "Show error and info flash messages with different styles",
+    "gold": "Patterns for Flask > Message Flashing > Flashing With Categories",
+    "top": "Patterns for Flask > Message Flashing > Flashing With Categories",
+    "rank": 1
+   },
+   {
+    "q": "Call my Flask endpoint from browser JavaScript and send JSON",
+    "gold": "Patterns for Flask > JavaScript, fetch, and JSON > Making a Request with fetch",
+    "top": "Patterns for Flask > JavaScript, fetch, and JSON > Return JSON from Views",
+    "rank": 2
+   },
+   {
+    "q": "Import views only when they are first used to speed up startup",
+    "gold": "Patterns for Flask > Lazily Loading Views",
+    "top": "Class-based Views > View Decorators",
+    "rank": null
+   },
+   {
+    "q": "My proxy only allows GET and POST; how do I send PATCH?",
+    "gold": "Patterns for Flask > Adding HTTP Method Overrides",
+    "top": "Patterns for Flask > Adding HTTP Method Overrides",
+    "rank": 1
+   },
+   {
+    "q": "Use a document database with an ODM in Flask",
+    "gold": "Patterns for Flask > MongoDB with MongoEngine",
+    "top": "Patterns for Flask > MongoDB with MongoEngine",
+    "rank": 1
+   },
+   {
+    "q": "Turn my single module app into a package as it grows",
+    "gold": "Patterns for Flask > Large Applications as Packages > Simple Packages",
+    "top": "Patterns for Flask > Large Applications as Packages",
+    "rank": null
+   },
+   {
+    "q": "Compute a hash of the raw request body as it is read",
+    "gold": "Patterns for Flask > Request Content Checksums",
+    "top": "Patterns for Flask > Request Content Checksums",
+    "rank": 1
+   },
+   {
+    "q": "Serve a React build where every unknown path returns index.html",
+    "gold": "Patterns for Flask > Single-Page Applications",
+    "top": "Patterns for Flask > Single-Page Applications",
+    "rank": 1
+   },
+   {
+    "q": "Define models with the ORM declarative base without the extension",
+    "gold": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "top": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "rank": 1
+   },
+   {
+    "q": "Helper that runs a query and returns rows as dictionaries with sqlite3",
+    "gold": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying",
+    "rank": 1
+   },
+   {
+    "q": "Send a large CSV to the client piece by piece with a generator",
+    "gold": "Patterns for Flask > Streaming Contents > Basic Usage",
+    "top": "Patterns for Flask > Streaming Contents",
+    "rank": 2
+   },
+   {
+    "q": "Child page that overrides blocks of a parent template",
+    "gold": "Patterns for Flask > Template Inheritance > Child Template",
+    "top": "Patterns for Flask > Template Inheritance > Child Template",
+    "rank": 1
+   },
+   {
+    "q": "Put the language code in every URL like /de/about",
+    "gold": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "top": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "rank": 1
+   },
+   {
+    "q": "Write a decorator that caches a view's output",
+    "gold": "Patterns for Flask > View Decorators > Caching Decorator",
+    "top": "Patterns for Flask > View Decorators > Caching Decorator",
+    "rank": 1
+   },
+   {
+    "q": "Validate a registration form with WTForms in the view",
+    "gold": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "top": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "rank": 1
+   },
+   {
+    "q": "Protect forms against cross-site request forgery",
+    "gold": "Security Considerations > Cross-Site Request Forgery (CSRF)",
+    "top": "Security Considerations > Cross-Site Scripting (XSS)",
+    "rank": 3
+   },
+   {
+    "q": "Tell browsers to only connect over HTTPS in future",
+    "gold": "Security Considerations > Security Headers > HTTP Strict Transport Security (HSTS)",
+    "top": "Security Considerations > Security Headers > HTTP Strict Transport Security (HSTS)",
+    "rank": 1
+   },
+   {
+    "q": "Stop other sites from embedding my pages in an iframe",
+    "gold": "Security Considerations > Security Headers > X-Frame-Options",
+    "top": "Security Considerations > Security Headers > X-Frame-Options",
+    "rank": 1
+   },
+   {
+    "q": "Restrict where scripts and styles can load from",
+    "gold": "Security Considerations > Security Headers > Content Security Policy (CSP)",
+    "top": "Command Line Interface > Custom Scripts",
+    "rank": null
+   },
+   {
+    "q": "Run the app with gunicorn and four worker processes",
+    "gold": "Deploying to Production > Gunicorn > Running",
+    "top": "Deploying to Production > Gunicorn > Running",
+    "rank": 1
+   },
+   {
+    "q": "Pure-Python production WSGI server that works on Windows",
+    "gold": "Deploying to Production > Waitress",
+    "top": "Deploying to Production > Waitress",
+    "rank": 1
+   },
+   {
+    "q": "Configure nginx as a reverse proxy in front of the app",
+    "gold": "Deploying to Production > nginx > Configuration",
+    "top": "Deploying to Production > eventlet > Binding Externally",
+    "rank": null
+   },
+   {
+    "q": "My app sees the proxy's IP instead of the client's, how do I fix url_for and remote_addr?",
+    "gold": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "top": "Deploying to Production > uWSGI > Binding Externally",
+    "rank": null
+   },
+   {
+    "q": "Serve the Flask app from Apache with the mod_wsgi module",
+    "gold": "Deploying to Production > mod_wsgi",
+    "top": "Deploying to Production > mod_wsgi",
+    "rank": 1
+   },
+   {
+    "q": "Does making views async make Flask faster?",
+    "gold": "Using async and await > Performance",
+    "top": "Using async and await > Performance",
+    "rank": 1
+   },
+   {
+    "q": "When should I use Quart instead of Flask?",
+    "gold": "Using async and await > When to use Quart instead",
+    "top": "Using async and await > When to use Quart instead",
+    "rank": 1
+   },
+   {
+    "q": "Why does Flask make you create an explicit app object instead of a global one?",
+    "gold": "Design Decisions in Flask > The Explicit Application Object",
+    "top": "Quickstart > Accessing Request Data",
+    "rank": 3
+   },
+   {
+    "q": "What does the word micro in microframework actually mean?",
+    "gold": "Design Decisions in Flask > What does \"micro\" mean?",
+    "top": "Design Decisions in Flask > What does \"micro\" mean?",
+    "rank": 1
+   },
+   {
+    "q": "What should I call my extension package on PyPI?",
+    "gold": "Flask Extension Development > Naming",
+    "top": "Extensions > Finding Extensions",
+    "rank": null
+   },
+   {
+    "q": "Support init_app so my extension works with the factory pattern",
+    "gold": "Flask Extension Development > The Extension Class and Initialization",
+    "top": "Flask Extension Development > The Extension Class and Initialization",
+    "rank": 1
+   },
+   {
+    "q": "Why choose this library over argparse?",
+    "gold": "Why Click? > Why not Argparse?",
+    "top": "Why Click? > Why not Argparse?",
+    "rank": 1
+   },
+   {
+    "q": "Print text in a way that works on every terminal and encoding",
+    "gold": "Quickstart > Echoing",
+    "top": "Unicode Support",
+    "rank": null
+   },
+   {
+    "q": "Group several commands under one entry point",
+    "gold": "Quickstart > Nesting Commands",
+    "top": "Quickstart > Nesting Commands",
+    "rank": 1
+   },
+   {
+    "q": "Expose my CLI as a console script when the package is installed",
+    "gold": "Setuptools Integration > Introduction",
+    "top": "Setuptools Integration > Testing The Script",
+    "rank": 2
+   },
+   {
+    "q": "What is the difference between an option and an argument?",
+    "gold": "Parameters > Differences",
+    "top": "Parameters",
+    "rank": 5
+   },
+   {
+    "q": "Write a custom type that converts input and reports bad values",
+    "gold": "Parameters > Implementing Custom Types",
+    "top": "Parameters > Implementing Custom Types",
+    "rank": 1
+   },
+   {
+    "q": "Accept an option that takes exactly two numbers",
+    "gold": "Options > Multi Value Options",
+    "top": "Parameters > Differences",
+    "rank": 5
+   },
+   {
+    "q": "Let the user pass --tag several times and collect them",
+    "gold": "Options > Multiple Options",
+    "top": "Options > Dynamic Defaults for Prompts",
+    "rank": null
+   },
+   {
+    "q": "Support -vvv for increasing verbosity",
+    "gold": "Options > Counting",
+    "top": "Options > Counting",
+    "rank": 1
+   },
+   {
+    "q": "Make a --shout/--no-shout on-off switch",
+    "gold": "Options > Boolean Flags",
+    "top": "Options > Boolean Flags",
+    "rank": 1
+   },
+   {
+    "q": "Restrict an option to one of a few allowed strings",
+    "gold": "Options > Choice Options",
+    "top": "Parameters",
+    "rank": null
+   },
+   {
+    "q": "Ask for a password with hidden input and confirmation",
+    "gold": "Options > Password Prompts",
+    "top": "Options > Password Prompts",
+    "rank": 1
+   },
+   {
+    "q": "Make --version exit immediately before other options are processed",
+    "gold": "Options > Callbacks and Eager Options",
+    "top": "Options > Callbacks and Eager Options",
+    "rank": 1
+   },
+   {
+    "q": "Add a --yes flag to skip the are-you-sure question for dangerous commands",
+    "gold": "Options > Yes Parameters",
+    "top": "Options > Yes Parameters",
+    "rank": 1
+   },
+   {
+    "q": "Read an option's value from an environment variable with a prefix",
+    "gold": "Options > Values from Environment Variables",
+    "top": "Arguments > Environment Variables",
+    "rank": 2
+   },
+   {
+    "q": "Clamp a number to a minimum and maximum",
+    "gold": "Options > Range Options",
+    "top": "Options > Range Options",
+    "rank": 1
+   },
+   {
+    "q": "Accept any number of filenames as positional parameters",
+    "gold": "Arguments > Variadic Arguments",
+    "top": "Parameters > Differences",
+    "rank": 3
+   },
+   {
+    "q": "Take a file argument that can also be - for stdin",
+    "gold": "Arguments > File Arguments",
+    "top": "Utilities > Intelligent File Opening",
+    "rank": 2
+   },
+   {
+    "q": "Pass an argument that starts with a dash without it being treated as an option",
+    "gold": "Arguments > Option-Like Arguments",
+    "top": "Options > Name Your Options",
+    "rank": 4
+   },
+   {
+    "q": "Share an object between a group and its subcommands",
+    "gold": "Commands and Groups > Nested Handling and Contexts",
+    "top": "Commands and Groups > Group Invocation Without Command",
+    "rank": null
+   },
+   {
+    "q": "Run the group callback even when no subcommand is given",
+    "gold": "Commands and Groups > Group Invocation Without Command",
+    "top": "Commands and Groups > Callback Invocation",
+    "rank": 2
+   },
+   {
+    "q": "Load subcommands dynamically from files in a folder",
+    "gold": "Commands and Groups > Custom Multi Commands",
+    "top": "Commands and Groups > Custom Multi Commands",
+    "rank": 1
+   },
+   {
+    "q": "Run several subcommands in one invocation",
+    "gold": "Commands and Groups > Multi Command Chaining",
+    "top": "Complex Applications > Lazily Loading Subcommands > What triggers Lazy Loading?",
+    "rank": null
+   },
+   {
+    "q": "Set default values for options from a config file via the context",
+    "gold": "Commands and Groups > Context Defaults",
+    "top": "Shell Completion > Enabling Completion",
+    "rank": null
+   },
+   {
+    "q": "Ask the user yes or no before continuing",
+    "gold": "User Input Prompts > Confirmation Prompts",
+    "top": "User Input Prompts",
+    "rank": 3
+   },
+   {
+    "q": "Write help text for my command using the docstring",
+    "gold": "Documenting Scripts > Help Texts",
+    "top": "Documenting Scripts",
+    "rank": 2
+   },
+   {
+    "q": "Keep my example output from being re-wrapped in help",
+    "gold": "Documenting Scripts > Preventing Rewrapping",
+    "top": "Documenting Scripts > Truncating Help Texts",
+    "rank": 3
+   },
+   {
+    "q": "Use -h as well as --help",
+    "gold": "Documenting Scripts > Help Parameter Customization",
+    "top": "Documenting Scripts > Command Epilog Help",
+    "rank": 4
+   },
+   {
+    "q": "Build a tool with subcommands like git's clone and commit",
+    "gold": "Complex Applications > Building a Git Clone",
+    "top": "Complex Applications > Building a Git Clone",
+    "rank": 1
+   },
+   {
+    "q": "Import subcommand modules only when that subcommand runs",
+    "gold": "Complex Applications > Lazily Loading Subcommands",
+    "top": "Complex Applications > Lazily Loading Subcommands",
+    "rank": 1
+   },
+   {
+    "q": "Let users type a shorter prefix of a command name",
+    "gold": "Advanced Patterns > Command Aliases",
+    "top": "Options > Prompting",
+    "rank": null
+   },
+   {
+    "q": "Call another command from inside a command",
+    "gold": "Advanced Patterns > Invoking Other Commands",
+    "top": "Complex Applications",
+    "rank": 3
+   },
+   {
+    "q": "Pass options I don't recognise through to another program",
+    "gold": "Advanced Patterns > Forwarding Unknown Options",
+    "top": "Commands and Groups > Passing Parameters",
+    "rank": null
+   },
+   {
+    "q": "Close a database connection when the command finishes",
+    "gold": "Advanced Patterns > Managing Resources",
+    "top": "Quickstart > Nesting Commands",
+    "rank": 2
+   },
+   {
+    "q": "Was this value typed by the user or did it come from the default?",
+    "gold": "Advanced Patterns > Detecting the Source of a Parameter",
+    "top": "Options > Dynamic Defaults for Prompts",
+    "rank": null
+   },
+   {
+    "q": "Invoke my CLI in a unit test and check the exit code and output",
+    "gold": "Testing Click Applications > Basic Testing",
+    "top": "Testing Click Applications",
+    "rank": 2
+   },
+   {
+    "q": "Run a test that writes files inside a temporary directory",
+    "gold": "Testing Click Applications > File System Isolation",
+    "top": "Testing Click Applications > File System Isolation",
+    "rank": 1
+   },
+   {
+    "q": "Feed text to stdin during a test",
+    "gold": "Testing Click Applications > Input Streams",
+    "top": "Testing Click Applications",
+    "rank": 4
+   },
+   {
+    "q": "Print coloured and bold text in the terminal",
+    "gold": "Utilities > ANSI Colors",
+    "top": "Utilities > ANSI Colors",
+    "rank": 1
+   },
+   {
+    "q": "Show long output through less",
+    "gold": "Utilities > Pager Support",
+    "top": "Utilities > Pager Support",
+    "rank": 1
+   },
+   {
+    "q": "Open the user's text editor and get back what they typed",
+    "gold": "Utilities > Launching Editors",
+    "top": "Utilities > Launching Editors",
+    "rank": 1
+   },
+   {
+    "q": "Where should my app store its config files on each OS?",
+    "gold": "Utilities > Finding Application Folders",
+    "top": "Utilities > Finding Application Folders",
+    "rank": 1
+   },
+   {
+    "q": "Display a progress bar while iterating",
+    "gold": "Utilities > Showing Progress Bars",
+    "top": "Utilities > Showing Progress Bars",
+    "rank": 1
+   },
+   {
+    "q": "Turn on tab completion for bash or zsh",
+    "gold": "Shell Completion > Enabling Completion",
+    "top": "Shell Completion",
+    "rank": 2
+   },
+   {
+    "q": "Suggest values for an option when the user presses tab",
+    "gold": "Shell Completion > Overriding Value Completion",
+    "top": "Shell Completion",
+    "rank": null
+   },
+   {
+    "q": "Which exception should I raise to report bad usage?",
+    "gold": "Exception Handling > Which Exceptions Exist?",
+    "top": "Exception Handling",
+    "rank": 4
+   },
+   {
+    "q": "Stop the library from catching exceptions so I can handle them myself",
+    "gold": "Exception Handling > What if I don't want that?",
+    "top": "Exception Handling",
+    "rank": 3
+   },
+   {
+    "q": "Arguments with invalid bytes in filenames on Linux",
+    "gold": "Unicode Support > Surrogate Handling",
+    "top": "Arguments > File Path Arguments",
+    "rank": null
+   }
+  ]
+ },
+ {
+  "name": "DSI-lite (flat ids)",
+  "recall1": 0.46153846153846156,
+  "recall5": 0.7307692307692307,
+  "mrr": 0.5598290598290598,
+  "chapter1": 0.6794871794871795,
+  "ms_per_query": 0.5205957884613372,
+  "per_q": [
+   {
+    "q": "Which Python versions does Flask support?",
+    "gold": "Installation > Python Version",
+    "top": "Installation > Python Version",
+    "rank": 1
+   },
+   {
+    "q": "How do I make an isolated environment for my project before installing Flask?",
+    "gold": "Installation > Virtual environments > Create an environment",
+    "top": "Installation > Install Flask",
+    "rank": null
+   },
+   {
+    "q": "What packages get pulled in automatically when I install Flask?",
+    "gold": "Installation > Dependencies",
+    "top": "Installation > Install Flask",
+    "rank": null
+   },
+   {
+    "q": "Turn on the interactive debugger and automatic reloading while developing",
+    "gold": "Quickstart > Debug Mode",
+    "top": "Extensions > Building Extensions",
+    "rank": 5
+   },
+   {
+    "q": "How do I stop user input from being injected as HTML when I return it?",
+    "gold": "Quickstart > HTML Escaping",
+    "top": "Security Considerations > Cross-Site Scripting (XSS)",
+    "rank": 4
+   },
+   {
+    "q": "Capture part of the URL as an integer argument to my view",
+    "gold": "Quickstart > Routing > Variable Rules",
+    "top": "Quickstart > Routing > URL Building",
+    "rank": null
+   },
+   {
+    "q": "Why does a URL with a trailing slash redirect but one without gives 404?",
+    "gold": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "top": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "rank": 1
+   },
+   {
+    "q": "Generate the URL for a view function instead of hard-coding it",
+    "gold": "Quickstart > Routing > URL Building",
+    "top": "Quickstart > Routing > URL Building",
+    "rank": 1
+   },
+   {
+    "q": "Make one route accept both GET and POST",
+    "gold": "Quickstart > Routing > HTTP Methods",
+    "top": "Quickstart > Routing > Variable Rules",
+    "rank": null
+   },
+   {
+    "q": "How do I read a value a user submitted in a form?",
+    "gold": "Quickstart > Accessing Request Data > The Request Object",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": null
+   },
+   {
+    "q": "Save a file that a user sent through an HTML form",
+    "gold": "Quickstart > Accessing Request Data > File Uploads",
+    "top": "Quickstart > Accessing Request Data > File Uploads",
+    "rank": 1
+   },
+   {
+    "q": "Read and set cookies on the client",
+    "gold": "Quickstart > Accessing Request Data > Cookies",
+    "top": "Quickstart > Accessing Request Data > Cookies",
+    "rank": 1
+   },
+   {
+    "q": "Send the user somewhere else or abort with an error code",
+    "gold": "Quickstart > Redirects and Errors",
+    "top": "Handling Application Errors > Custom Error Pages",
+    "rank": 2
+   },
+   {
+    "q": "If my view returns a dict, what does Flask do with it?",
+    "gold": "Quickstart > About Responses > APIs with JSON",
+    "top": "Tutorial > Blueprints and Views",
+    "rank": 4
+   },
+   {
+    "q": "Remember who is logged in across requests using a signed cookie",
+    "gold": "Quickstart > Sessions",
+    "top": "Quickstart > Sessions",
+    "rank": 1
+   },
+   {
+    "q": "Show a one-time notice to the user on the next page",
+    "gold": "Quickstart > Message Flashing",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": null
+   },
+   {
+    "q": "Wrap my app with WSGI middleware like ProxyFix",
+    "gold": "Quickstart > Hooking in WSGI Middleware",
+    "top": "Quickstart > Hooking in WSGI Middleware",
+    "rank": 1
+   },
+   {
+    "q": "How should the files and folders of the tutorial project be organised?",
+    "gold": "Tutorial > Project Layout",
+    "top": "Tutorial",
+    "rank": 2
+   },
+   {
+    "q": "Write a create_app function that builds and configures the app",
+    "gold": "Tutorial > Application Setup > The Application Factory",
+    "top": "Configuration Handling > Configuring from Data Files",
+    "rank": null
+   },
+   {
+    "q": "Open a sqlite connection once per request and close it at the end",
+    "gold": "Tutorial > Define and Access the Database > Connect to the Database",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask",
+    "rank": 2
+   },
+   {
+    "q": "Add a flask init-db command that runs schema.sql",
+    "gold": "Tutorial > Define and Access the Database > Register with the Application",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask > Initial Schemas",
+    "rank": null
+   },
+   {
+    "q": "Write the view that signs up a new user and hashes their password",
+    "gold": "Tutorial > Blueprints and Views > The First View: Register",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": 1
+   },
+   {
+    "q": "Decorator that sends anonymous users to the login page",
+    "gold": "Tutorial > Blueprints and Views > Require Authentication in Other Views",
+    "top": "Tutorial > Blueprints and Views > Login",
+    "rank": null
+   },
+   {
+    "q": "Shared base HTML template that other pages extend in the tutorial",
+    "gold": "Tutorial > Templates > The Base Layout",
+    "top": "Patterns for Flask > Template Inheritance > Base Template",
+    "rank": 2
+   },
+   {
+    "q": "Only allow the author of a post to edit it",
+    "gold": "Tutorial > Blog Blueprint > Update",
+    "top": "Tutorial > Blog Blueprint",
+    "rank": 4
+   },
+   {
+    "q": "Describe the project in pyproject.toml so it can be pip installed",
+    "gold": "Tutorial > Make the Project Installable > Describe the Project",
+    "top": "Tutorial > Make the Project Installable > Describe the Project",
+    "rank": 1
+   },
+   {
+    "q": "Measure how much of the code the tests exercise",
+    "gold": "Tutorial > Test Coverage > Running the Tests",
+    "top": "Tutorial > Test Coverage",
+    "rank": 3
+   },
+   {
+    "q": "Generate a random secret key for the production instance",
+    "gold": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "top": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "rank": 1
+   },
+   {
+    "q": "Make a custom Jinja filter that reverses a string",
+    "gold": "Templates > Registering Filters",
+    "top": "Templates > Registering Filters",
+    "rank": 1
+   },
+   {
+    "q": "Inject a variable into every template automatically",
+    "gold": "Templates > Context Processors",
+    "top": "Templates > Context Processors",
+    "rank": 1
+   },
+   {
+    "q": "Which variables are available in templates without passing them?",
+    "gold": "Templates > Standard Context",
+    "top": "Templates > Context Processors",
+    "rank": 3
+   },
+   {
+    "q": "Turn off escaping for a block of trusted markup in a template",
+    "gold": "Templates > Controlling Autoescaping",
+    "top": "Quickstart > Rendering Templates",
+    "rank": 5
+   },
+   {
+    "q": "Set up pytest fixtures that create an app and a client",
+    "gold": "Testing Flask Applications > Fixtures",
+    "top": "Testing Flask Applications > Fixtures",
+    "rank": 1
+   },
+   {
+    "q": "Post JSON to an endpoint from a test and check the reply",
+    "gold": "Testing Flask Applications > Sending Requests with the Test Client > JSON Data",
+    "top": "Tutorial > Test Coverage > Blog",
+    "rank": 2
+   },
+   {
+    "q": "Change what is stored in the session before a test request",
+    "gold": "Testing Flask Applications > Accessing and Modifying the Session",
+    "top": "Tutorial > Blueprints and Views > Login",
+    "rank": null
+   },
+   {
+    "q": "Invoke a custom click command from a test",
+    "gold": "Testing Flask Applications > Running Commands with the CLI Runner",
+    "top": "Command Line Interface > Custom Commands",
+    "rank": 2
+   },
+   {
+    "q": "Report crashes to an error tracking service like Sentry",
+    "gold": "Handling Application Errors > Error Logging Tools",
+    "top": "Handling Application Errors > Error Logging Tools",
+    "rank": 1
+   },
+   {
+    "q": "Register a function that runs when a 404 happens",
+    "gold": "Handling Application Errors > Error Handlers > Registering",
+    "top": "Handling Application Errors > Error Handlers > Registering",
+    "rank": 1
+   },
+   {
+    "q": "Catch every HTTPException with one handler",
+    "gold": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "top": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "rank": 1
+   },
+   {
+    "q": "Serve a friendly page when something is not found",
+    "gold": "Handling Application Errors > Custom Error Pages",
+    "top": "Handling Application Errors > Custom Error Pages",
+    "rank": 1
+   },
+   {
+    "q": "Respond with a JSON error body instead of HTML for my API",
+    "gold": "Handling Application Errors > Returning API Errors as JSON",
+    "top": "Handling Application Errors > Returning API Errors as JSON",
+    "rank": 1
+   },
+   {
+    "q": "Why should I never run the interactive debugger on a live server?",
+    "gold": "Debugging Application Errors > In Production",
+    "top": "Quickstart > Debug Mode",
+    "rank": null
+   },
+   {
+    "q": "Use my IDE's debugger with the Flask app",
+    "gold": "Debugging Application Errors > External Debuggers",
+    "top": "Command Line Interface > Run the Development Server > Debug Mode",
+    "rank": 2
+   },
+   {
+    "q": "Configure logging with dictConfig before the app is created",
+    "gold": "Logging > Basic Configuration",
+    "top": "Logging > Basic Configuration",
+    "rank": 1
+   },
+   {
+    "q": "Get an email to the admins when an error is logged",
+    "gold": "Logging > Email Errors to Admins",
+    "top": "Handling Application Errors > Logging",
+    "rank": 2
+   },
+   {
+    "q": "Add the requested URL and remote address to each log line",
+    "gold": "Logging > Injecting Request Information",
+    "top": "Logging > Injecting Request Information",
+    "rank": 1
+   },
+   {
+    "q": "What does the SESSION_COOKIE_SECURE setting do?",
+    "gold": "Configuration Handling > Builtin Configuration Values",
+    "top": "Configuration Handling > Builtin Configuration Values",
+    "rank": 1
+   },
+   {
+    "q": "Load settings from a TOML or JSON file",
+    "gold": "Configuration Handling > Configuring from Data Files",
+    "top": "Configuration Handling > Configuring from Data Files",
+    "rank": 1
+   },
+   {
+    "q": "Read every FLASK_ prefixed environment variable into config",
+    "gold": "Configuration Handling > Configuring from Environment Variables",
+    "top": "Configuration Handling > Instance Folders",
+    "rank": 2
+   },
+   {
+    "q": "Keep separate settings for development and production using classes",
+    "gold": "Configuration Handling > Development / Production",
+    "top": "Configuration Handling > Development / Production",
+    "rank": 1
+   },
+   {
+    "q": "Where should files that change at runtime and shouldn't be in version control live?",
+    "gold": "Configuration Handling > Instance Folders",
+    "top": "Tutorial > Project Layout",
+    "rank": 2
+   },
+   {
+    "q": "Record which templates were rendered during a test using blinker",
+    "gold": "Signals > Subscribing to Signals",
+    "top": "Signals > Subscribing to Signals",
+    "rank": 1
+   },
+   {
+    "q": "Define my own signal in an extension",
+    "gold": "Signals > Creating Signals",
+    "top": "Signals",
+    "rank": null
+   },
+   {
+    "q": "Write a view as a class so I can reuse it for several models",
+    "gold": "Class-based Views > Basic Reusable View",
+    "top": "Class-based Views > Basic Reusable View",
+    "rank": 1
+   },
+   {
+    "q": "Are class-based view instances created per request?",
+    "gold": "Class-based Views > View Lifetime and self",
+    "top": "Class-based Views",
+    "rank": 2
+   },
+   {
+    "q": "Build a REST API where get, post and delete are separate methods on a class",
+    "gold": "Class-based Views > Method Dispatching and APIs",
+    "top": "Class-based Views > Method Dispatching and APIs",
+    "rank": 1
+   },
+   {
+    "q": "Step by step, what happens when a request comes in?",
+    "gold": "Application Structure and Lifecycle > How a Request is Handled",
+    "top": "Application Structure and Lifecycle > How a Request is Handled",
+    "rank": 1
+   },
+   {
+    "q": "Use current_app in a script that runs outside a request",
+    "gold": "The Application Context > Manually Push a Context",
+    "top": "The Request Context > Manually Push a Context",
+    "rank": 2
+   },
+   {
+    "q": "Where should I keep a database connection for the duration of a request?",
+    "gold": "The Application Context > Storing Data",
+    "top": "Tutorial > Define and Access the Database > Connect to the Database",
+    "rank": null
+   },
+   {
+    "q": "Run cleanup code after every request even if there was an exception",
+    "gold": "The Request Context > Callbacks and Errors > Teardown Callbacks",
+    "top": "Application Structure and Lifecycle > How a Request is Handled",
+    "rank": 4
+   },
+   {
+    "q": "Get the real object behind the request proxy",
+    "gold": "The Request Context > Notes On Proxies",
+    "top": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "rank": 2
+   },
+   {
+    "q": "Put a set of views under a common /admin prefix",
+    "gold": "Modular Applications with Blueprints > Registering Blueprints",
+    "top": "Patterns for Flask > Application Factories > Basic Factories",
+    "rank": null
+   },
+   {
+    "q": "Register a blueprint inside another blueprint",
+    "gold": "Modular Applications with Blueprints > Nesting Blueprints",
+    "top": "Modular Applications with Blueprints > Registering Blueprints",
+    "rank": 5
+   },
+   {
+    "q": "Give a blueprint its own templates folder",
+    "gold": "Modular Applications with Blueprints > Blueprint Resources > Templates",
+    "top": "Modular Applications with Blueprints > Blueprint Resources > Templates",
+    "rank": 1
+   },
+   {
+    "q": "How do I find packages that add features to Flask?",
+    "gold": "Extensions > Finding Extensions",
+    "top": "Extensions > Finding Extensions",
+    "rank": 1
+   },
+   {
+    "q": "How does the flask command figure out where my app is?",
+    "gold": "Command Line Interface > Application Discovery",
+    "top": "Command Line Interface > Plugins",
+    "rank": null
+   },
+   {
+    "q": "Load FLASK_APP from a .env file automatically",
+    "gold": "Command Line Interface > Environment Variables From dotenv",
+    "top": "Command Line Interface > Environment Variables From dotenv",
+    "rank": 1
+   },
+   {
+    "q": "Add my own subcommand to the flask CLI",
+    "gold": "Command Line Interface > Custom Commands",
+    "top": "Flask Extension Development > Adding Behavior",
+    "rank": 2
+   },
+   {
+    "q": "Set up a run configuration for Flask in PyCharm",
+    "gold": "Command Line Interface > PyCharm Integration",
+    "top": "Command Line Interface > PyCharm Integration",
+    "rank": 1
+   },
+   {
+    "q": "The dev server says the port is already taken",
+    "gold": "Development Server > Command Line > Address already in use",
+    "top": "Development Server > Command Line > Address already in use",
+    "rank": 1
+   },
+   {
+    "q": "Simulate a request in a Python shell to poke at request data",
+    "gold": "Working with the Shell > Creating a Request Context",
+    "top": "The Request Context > Manually Push a Context",
+    "rank": null
+   },
+   {
+    "q": "Serve two separate Flask apps under different URL paths in one process",
+    "gold": "Patterns for Flask > Application Dispatching > Dispatch by Path",
+    "top": "Patterns for Flask > Single-Page Applications",
+    "rank": null
+   },
+   {
+    "q": "Initialise an extension without binding it to a specific app object",
+    "gold": "Patterns for Flask > Application Factories > Factories & Extensions",
+    "top": "Flask Extension Development > The Extension Class and Initialization",
+    "rank": 3
+   },
+   {
+    "q": "Run slow jobs in the background with a task queue",
+    "gold": "Patterns for Flask > Background Tasks with Celery",
+    "top": "Patterns for Flask > Background Tasks with Celery",
+    "rank": 1
+   },
+   {
+    "q": "Check whether a Celery job has finished and get its return value",
+    "gold": "Patterns for Flask > Background Tasks with Celery > Getting Results",
+    "top": "Quickstart > About Responses",
+    "rank": 4
+   },
+   {
+    "q": "Change the response from inside a view before it is created, like setting a cookie later",
+    "gold": "Patterns for Flask > Deferred Request Callbacks",
+    "top": "Configuration Handling > Builtin Configuration Values",
+    "rank": 5
+   },
+   {
+    "q": "Show a little icon in the browser tab for my site",
+    "gold": "Patterns for Flask > Adding a favicon",
+    "top": "Patterns for Flask > Adding a favicon",
+    "rank": 1
+   },
+   {
+    "q": "Limit the size of uploaded files",
+    "gold": "Patterns for Flask > Uploading Files > Improving Uploads",
+    "top": "Patterns for Flask > Uploading Files",
+    "rank": 3
+   },
+   {
+    "q": "Show error and info flash messages with different styles",
+    "gold": "Patterns for Flask > Message Flashing > Flashing With Categories",
+    "top": "Patterns for Flask > Message Flashing > Simple Flashing",
+    "rank": 3
+   },
+   {
+    "q": "Call my Flask endpoint from browser JavaScript and send JSON",
+    "gold": "Patterns for Flask > JavaScript, fetch, and JSON > Making a Request with fetch",
+    "top": "Patterns for Flask > JavaScript, fetch, and JSON > Rendering Templates",
+    "rank": null
+   },
+   {
+    "q": "Import views only when they are first used to speed up startup",
+    "gold": "Patterns for Flask > Lazily Loading Views",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": null
+   },
+   {
+    "q": "My proxy only allows GET and POST; how do I send PATCH?",
+    "gold": "Patterns for Flask > Adding HTTP Method Overrides",
+    "top": "Class-based Views > Method Dispatching and APIs",
+    "rank": 4
+   },
+   {
+    "q": "Use a document database with an ODM in Flask",
+    "gold": "Patterns for Flask > MongoDB with MongoEngine",
+    "top": "Patterns for Flask > Application Dispatching > Working with this Document",
+    "rank": null
+   },
+   {
+    "q": "Turn my single module app into a package as it grows",
+    "gold": "Patterns for Flask > Large Applications as Packages > Simple Packages",
+    "top": "Deploying to Production > Waitress > Running",
+    "rank": null
+   },
+   {
+    "q": "Compute a hash of the raw request body as it is read",
+    "gold": "Patterns for Flask > Request Content Checksums",
+    "top": "Patterns for Flask > Request Content Checksums",
+    "rank": 1
+   },
+   {
+    "q": "Serve a React build where every unknown path returns index.html",
+    "gold": "Patterns for Flask > Single-Page Applications",
+    "top": "Quickstart > Routing > URL Building",
+    "rank": null
+   },
+   {
+    "q": "Define models with the ORM declarative base without the extension",
+    "gold": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "top": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "rank": 1
+   },
+   {
+    "q": "Helper that runs a query and returns rows as dictionaries with sqlite3",
+    "gold": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying",
+    "rank": 1
+   },
+   {
+    "q": "Send a large CSV to the client piece by piece with a generator",
+    "gold": "Patterns for Flask > Streaming Contents > Basic Usage",
+    "top": "Patterns for Flask > Streaming Contents > Streaming from Templates",
+    "rank": 3
+   },
+   {
+    "q": "Child page that overrides blocks of a parent template",
+    "gold": "Patterns for Flask > Template Inheritance > Child Template",
+    "top": "Patterns for Flask > Template Inheritance > Child Template",
+    "rank": 1
+   },
+   {
+    "q": "Put the language code in every URL like /de/about",
+    "gold": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "top": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "rank": 1
+   },
+   {
+    "q": "Write a decorator that caches a view's output",
+    "gold": "Patterns for Flask > View Decorators > Caching Decorator",
+    "top": "Patterns for Flask > View Decorators > Caching Decorator",
+    "rank": 1
+   },
+   {
+    "q": "Validate a registration form with WTForms in the view",
+    "gold": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "top": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "rank": 1
+   },
+   {
+    "q": "Protect forms against cross-site request forgery",
+    "gold": "Security Considerations > Cross-Site Request Forgery (CSRF)",
+    "top": "Security Considerations > Cross-Site Request Forgery (CSRF)",
+    "rank": 1
+   },
+   {
+    "q": "Tell browsers to only connect over HTTPS in future",
+    "gold": "Security Considerations > Security Headers > HTTP Strict Transport Security (HSTS)",
+    "top": "Tutorial > Define and Access the Database > Connect to the Database",
+    "rank": null
+   },
+   {
+    "q": "Stop other sites from embedding my pages in an iframe",
+    "gold": "Security Considerations > Security Headers > X-Frame-Options",
+    "top": "Security Considerations > Security Headers > X-Frame-Options",
+    "rank": 1
+   },
+   {
+    "q": "Restrict where scripts and styles can load from",
+    "gold": "Security Considerations > Security Headers > Content Security Policy (CSP)",
+    "top": "Command Line Interface > Custom Scripts",
+    "rank": null
+   },
+   {
+    "q": "Run the app with gunicorn and four worker processes",
+    "gold": "Deploying to Production > Gunicorn > Running",
+    "top": "Deploying to Production > Gunicorn",
+    "rank": 2
+   },
+   {
+    "q": "Pure-Python production WSGI server that works on Windows",
+    "gold": "Deploying to Production > Waitress",
+    "top": "Tutorial > Deploy to Production > Run with a Production Server",
+    "rank": 2
+   },
+   {
+    "q": "Configure nginx as a reverse proxy in front of the app",
+    "gold": "Deploying to Production > nginx > Configuration",
+    "top": "Deploying to Production > nginx",
+    "rank": null
+   },
+   {
+    "q": "My app sees the proxy's IP instead of the client's, how do I fix url_for and remote_addr?",
+    "gold": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "top": "Tutorial > Test Coverage > Setup and Fixtures",
+    "rank": 4
+   },
+   {
+    "q": "Serve the Flask app from Apache with the mod_wsgi module",
+    "gold": "Deploying to Production > mod_wsgi",
+    "top": "Deploying to Production > mod_wsgi",
+    "rank": 1
+   },
+   {
+    "q": "Does making views async make Flask faster?",
+    "gold": "Using async and await > Performance",
+    "top": "Using async and await > Performance",
+    "rank": 1
+   },
+   {
+    "q": "When should I use Quart instead of Flask?",
+    "gold": "Using async and await > When to use Quart instead",
+    "top": "Using async and await > When to use Quart instead",
+    "rank": 1
+   },
+   {
+    "q": "Why does Flask make you create an explicit app object instead of a global one?",
+    "gold": "Design Decisions in Flask > The Explicit Application Object",
+    "top": "Design Decisions in Flask > The Explicit Application Object",
+    "rank": 1
+   },
+   {
+    "q": "What does the word micro in microframework actually mean?",
+    "gold": "Design Decisions in Flask > What does \"micro\" mean?",
+    "top": "Design Decisions in Flask > What does \"micro\" mean?",
+    "rank": 1
+   },
+   {
+    "q": "What should I call my extension package on PyPI?",
+    "gold": "Flask Extension Development > Naming",
+    "top": "Extensions > Finding Extensions",
+    "rank": null
+   },
+   {
+    "q": "Support init_app so my extension works with the factory pattern",
+    "gold": "Flask Extension Development > The Extension Class and Initialization",
+    "top": "Flask Extension Development > The Extension Class and Initialization",
+    "rank": 1
+   },
+   {
+    "q": "Why choose this library over argparse?",
+    "gold": "Why Click? > Why not Argparse?",
+    "top": "Why Click? > Why not Argparse?",
+    "rank": 1
+   },
+   {
+    "q": "Print text in a way that works on every terminal and encoding",
+    "gold": "Quickstart > Echoing",
+    "top": "Unicode Support",
+    "rank": null
+   },
+   {
+    "q": "Group several commands under one entry point",
+    "gold": "Quickstart > Nesting Commands",
+    "top": "Complex Applications > Building a Git Clone > The Root Command",
+    "rank": 5
+   },
+   {
+    "q": "Expose my CLI as a console script when the package is installed",
+    "gold": "Setuptools Integration > Introduction",
+    "top": "Setuptools Integration > Scripts in Packages",
+    "rank": 3
+   },
+   {
+    "q": "What is the difference between an option and an argument?",
+    "gold": "Parameters > Differences",
+    "top": "Parameters",
+    "rank": null
+   },
+   {
+    "q": "Write a custom type that converts input and reports bad values",
+    "gold": "Parameters > Implementing Custom Types",
+    "top": "Parameters > Implementing Custom Types",
+    "rank": 1
+   },
+   {
+    "q": "Accept an option that takes exactly two numbers",
+    "gold": "Options > Multi Value Options",
+    "top": "Advanced Patterns > Forwarding Unknown Options",
+    "rank": null
+   },
+   {
+    "q": "Let the user pass --tag several times and collect them",
+    "gold": "Options > Multiple Options",
+    "top": "Options > Callbacks for Validation",
+    "rank": null
+   },
+   {
+    "q": "Support -vvv for increasing verbosity",
+    "gold": "Options > Counting",
+    "top": "Options > Counting",
+    "rank": 1
+   },
+   {
+    "q": "Make a --shout/--no-shout on-off switch",
+    "gold": "Options > Boolean Flags",
+    "top": "Options > Boolean Flags",
+    "rank": 1
+   },
+   {
+    "q": "Restrict an option to one of a few allowed strings",
+    "gold": "Options > Choice Options",
+    "top": "Advanced Patterns > Forwarding Unknown Options",
+    "rank": null
+   },
+   {
+    "q": "Ask for a password with hidden input and confirmation",
+    "gold": "Options > Password Prompts",
+    "top": "Options > Password Prompts",
+    "rank": 1
+   },
+   {
+    "q": "Make --version exit immediately before other options are processed",
+    "gold": "Options > Callbacks and Eager Options",
+    "top": "Options > Callbacks and Eager Options",
+    "rank": 1
+   },
+   {
+    "q": "Add a --yes flag to skip the are-you-sure question for dangerous commands",
+    "gold": "Options > Yes Parameters",
+    "top": "Options > Yes Parameters",
+    "rank": 1
+   },
+   {
+    "q": "Read an option's value from an environment variable with a prefix",
+    "gold": "Options > Values from Environment Variables",
+    "top": "Options > Values from Environment Variables",
+    "rank": 1
+   },
+   {
+    "q": "Clamp a number to a minimum and maximum",
+    "gold": "Options > Range Options",
+    "top": "Options > Range Options",
+    "rank": 1
+   },
+   {
+    "q": "Accept any number of filenames as positional parameters",
+    "gold": "Arguments > Variadic Arguments",
+    "top": "Utilities > Printing Filenames",
+    "rank": null
+   },
+   {
+    "q": "Take a file argument that can also be - for stdin",
+    "gold": "Arguments > File Arguments",
+    "top": "Arguments > File Arguments",
+    "rank": 1
+   },
+   {
+    "q": "Pass an argument that starts with a dash without it being treated as an option",
+    "gold": "Arguments > Option-Like Arguments",
+    "top": "Arguments > Option-Like Arguments",
+    "rank": 1
+   },
+   {
+    "q": "Share an object between a group and its subcommands",
+    "gold": "Commands and Groups > Nested Handling and Contexts",
+    "top": "Upgrading To Newer Releases > Upgrading to 3.2",
+    "rank": null
+   },
+   {
+    "q": "Run the group callback even when no subcommand is given",
+    "gold": "Commands and Groups > Group Invocation Without Command",
+    "top": "Commands and Groups > Multi Command Pipelines",
+    "rank": 4
+   },
+   {
+    "q": "Load subcommands dynamically from files in a folder",
+    "gold": "Commands and Groups > Custom Multi Commands",
+    "top": "Complex Applications > Lazily Loading Subcommands",
+    "rank": null
+   },
+   {
+    "q": "Run several subcommands in one invocation",
+    "gold": "Commands and Groups > Multi Command Chaining",
+    "top": "Commands and Groups > Callback Invocation",
+    "rank": null
+   },
+   {
+    "q": "Set default values for options from a config file via the context",
+    "gold": "Commands and Groups > Context Defaults",
+    "top": "Commands and Groups > Overriding Defaults",
+    "rank": 4
+   },
+   {
+    "q": "Ask the user yes or no before continuing",
+    "gold": "User Input Prompts > Confirmation Prompts",
+    "top": "Advanced Patterns > Callback Evaluation Order",
+    "rank": null
+   },
+   {
+    "q": "Write help text for my command using the docstring",
+    "gold": "Documenting Scripts > Help Texts",
+    "top": "Documenting Scripts > Help Texts",
+    "rank": 1
+   },
+   {
+    "q": "Keep my example output from being re-wrapped in help",
+    "gold": "Documenting Scripts > Preventing Rewrapping",
+    "top": "Documenting Scripts > Help Texts",
+    "rank": null
+   },
+   {
+    "q": "Use -h as well as --help",
+    "gold": "Documenting Scripts > Help Parameter Customization",
+    "top": "Documenting Scripts > Help Texts",
+    "rank": 3
+   },
+   {
+    "q": "Build a tool with subcommands like git's clone and commit",
+    "gold": "Complex Applications > Building a Git Clone",
+    "top": "Complex Applications > Building a Git Clone",
+    "rank": 1
+   },
+   {
+    "q": "Import subcommand modules only when that subcommand runs",
+    "gold": "Complex Applications > Lazily Loading Subcommands",
+    "top": "Complex Applications > Lazily Loading Subcommands",
+    "rank": 1
+   },
+   {
+    "q": "Let users type a shorter prefix of a command name",
+    "gold": "Advanced Patterns > Command Aliases",
+    "top": "Options > Other Prefix Characters",
+    "rank": null
+   },
+   {
+    "q": "Call another command from inside a command",
+    "gold": "Advanced Patterns > Invoking Other Commands",
+    "top": "Advanced Patterns > Invoking Other Commands",
+    "rank": 1
+   },
+   {
+    "q": "Pass options I don't recognise through to another program",
+    "gold": "Advanced Patterns > Forwarding Unknown Options",
+    "top": "Advanced Patterns > Forwarding Unknown Options",
+    "rank": 1
+   },
+   {
+    "q": "Close a database connection when the command finishes",
+    "gold": "Advanced Patterns > Managing Resources",
+    "top": "Quickstart > Nesting Commands",
+    "rank": 2
+   },
+   {
+    "q": "Was this value typed by the user or did it come from the default?",
+    "gold": "Advanced Patterns > Detecting the Source of a Parameter",
+    "top": "Options > Basic Value Options",
+    "rank": null
+   },
+   {
+    "q": "Invoke my CLI in a unit test and check the exit code and output",
+    "gold": "Testing Click Applications > Basic Testing",
+    "top": "Testing Click Applications > Basic Testing",
+    "rank": 1
+   },
+   {
+    "q": "Run a test that writes files inside a temporary directory",
+    "gold": "Testing Click Applications > File System Isolation",
+    "top": "Testing Click Applications > File System Isolation",
+    "rank": 1
+   },
+   {
+    "q": "Feed text to stdin during a test",
+    "gold": "Testing Click Applications > Input Streams",
+    "top": "Unicode Support",
+    "rank": null
+   },
+   {
+    "q": "Print coloured and bold text in the terminal",
+    "gold": "Utilities > ANSI Colors",
+    "top": "Utilities > Printing to Stdout",
+    "rank": null
+   },
+   {
+    "q": "Show long output through less",
+    "gold": "Utilities > Pager Support",
+    "top": "Utilities > Pager Support",
+    "rank": 1
+   },
+   {
+    "q": "Open the user's text editor and get back what they typed",
+    "gold": "Utilities > Launching Editors",
+    "top": "Utilities > Launching Editors",
+    "rank": 1
+   },
+   {
+    "q": "Where should my app store its config files on each OS?",
+    "gold": "Utilities > Finding Application Folders",
+    "top": "Utilities > Finding Application Folders",
+    "rank": 1
+   },
+   {
+    "q": "Display a progress bar while iterating",
+    "gold": "Utilities > Showing Progress Bars",
+    "top": "Utilities > Showing Progress Bars",
+    "rank": 1
+   },
+   {
+    "q": "Turn on tab completion for bash or zsh",
+    "gold": "Shell Completion > Enabling Completion",
+    "top": "Shell Completion > Enabling Completion",
+    "rank": 1
+   },
+   {
+    "q": "Suggest values for an option when the user presses tab",
+    "gold": "Shell Completion > Overriding Value Completion",
+    "top": "Shell Completion",
+    "rank": null
+   },
+   {
+    "q": "Which exception should I raise to report bad usage?",
+    "gold": "Exception Handling > Which Exceptions Exist?",
+    "top": "Exception Handling",
+    "rank": 3
+   },
+   {
+    "q": "Stop the library from catching exceptions so I can handle them myself",
+    "gold": "Exception Handling > What if I don't want that?",
+    "top": "Exception Handling",
+    "rank": 4
+   },
+   {
+    "q": "Arguments with invalid bytes in filenames on Linux",
+    "gold": "Unicode Support > Surrogate Handling",
+    "top": "Utilities > Printing Filenames",
+    "rank": 3
+   }
+  ]
+ },
+ {
+  "name": "STAIR-lite (TOC paths)",
+  "recall1": 0.46794871794871795,
+  "recall5": 0.7692307692307693,
+  "mrr": 0.5700854700854701,
+  "chapter1": 0.7243589743589743,
+  "ms_per_query": 1.7536639487179155,
+  "per_q": [
+   {
+    "q": "Which Python versions does Flask support?",
+    "gold": "Installation > Python Version",
+    "top": "Installation > Python Version",
+    "rank": 1
+   },
+   {
+    "q": "How do I make an isolated environment for my project before installing Flask?",
+    "gold": "Installation > Virtual environments > Create an environment",
+    "top": "Installation > Install Flask",
+    "rank": 3
+   },
+   {
+    "q": "What packages get pulled in automatically when I install Flask?",
+    "gold": "Installation > Dependencies",
+    "top": "Installation > Install Flask",
+    "rank": 3
+   },
+   {
+    "q": "Turn on the interactive debugger and automatic reloading while developing",
+    "gold": "Quickstart > Debug Mode",
+    "top": "Development Server > Command Line > Deferred Errors on Reload",
+    "rank": null
+   },
+   {
+    "q": "How do I stop user input from being injected as HTML when I return it?",
+    "gold": "Quickstart > HTML Escaping",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": null
+   },
+   {
+    "q": "Capture part of the URL as an integer argument to my view",
+    "gold": "Quickstart > Routing > Variable Rules",
+    "top": "Tutorial > Blueprints and Views > Endpoints and URLs",
+    "rank": null
+   },
+   {
+    "q": "Why does a URL with a trailing slash redirect but one without gives 404?",
+    "gold": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "top": "Quickstart > Routing > Unique URLs / Redirection Behavior",
+    "rank": 1
+   },
+   {
+    "q": "Generate the URL for a view function instead of hard-coding it",
+    "gold": "Quickstart > Routing > URL Building",
+    "top": "Quickstart > Routing > URL Building",
+    "rank": 1
+   },
+   {
+    "q": "Make one route accept both GET and POST",
+    "gold": "Quickstart > Routing > HTTP Methods",
+    "top": "Quickstart > Routing > Variable Rules",
+    "rank": 2
+   },
+   {
+    "q": "How do I read a value a user submitted in a form?",
+    "gold": "Quickstart > Accessing Request Data > The Request Object",
+    "top": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "rank": null
+   },
+   {
+    "q": "Save a file that a user sent through an HTML form",
+    "gold": "Quickstart > Accessing Request Data > File Uploads",
+    "top": "Patterns for Flask > Uploading Files > A Gentle Introduction",
+    "rank": null
+   },
+   {
+    "q": "Read and set cookies on the client",
+    "gold": "Quickstart > Accessing Request Data > Cookies",
+    "top": "Quickstart > Accessing Request Data > Cookies",
+    "rank": 1
+   },
+   {
+    "q": "Send the user somewhere else or abort with an error code",
+    "gold": "Quickstart > Redirects and Errors",
+    "top": "Handling Application Errors > Custom Error Pages",
+    "rank": null
+   },
+   {
+    "q": "If my view returns a dict, what does Flask do with it?",
+    "gold": "Quickstart > About Responses > APIs with JSON",
+    "top": "Patterns for Flask > View Decorators > Templating Decorator",
+    "rank": null
+   },
+   {
+    "q": "Remember who is logged in across requests using a signed cookie",
+    "gold": "Quickstart > Sessions",
+    "top": "Quickstart > Sessions",
+    "rank": 1
+   },
+   {
+    "q": "Show a one-time notice to the user on the next page",
+    "gold": "Quickstart > Message Flashing",
+    "top": "Quickstart > Routing",
+    "rank": null
+   },
+   {
+    "q": "Wrap my app with WSGI middleware like ProxyFix",
+    "gold": "Quickstart > Hooking in WSGI Middleware",
+    "top": "Quickstart > Hooking in WSGI Middleware",
+    "rank": 1
+   },
+   {
+    "q": "How should the files and folders of the tutorial project be organised?",
+    "gold": "Tutorial > Project Layout",
+    "top": "Tutorial > Make the Project Installable",
+    "rank": 3
+   },
+   {
+    "q": "Write a create_app function that builds and configures the app",
+    "gold": "Tutorial > Application Setup > The Application Factory",
+    "top": "Tutorial > Define and Access the Database > Register with the Application",
+    "rank": 5
+   },
+   {
+    "q": "Open a sqlite connection once per request and close it at the end",
+    "gold": "Tutorial > Define and Access the Database > Connect to the Database",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask",
+    "rank": 5
+   },
+   {
+    "q": "Add a flask init-db command that runs schema.sql",
+    "gold": "Tutorial > Define and Access the Database > Register with the Application",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask > Initial Schemas",
+    "rank": null
+   },
+   {
+    "q": "Write the view that signs up a new user and hashes their password",
+    "gold": "Tutorial > Blueprints and Views > The First View: Register",
+    "top": "Tutorial > Blueprints and Views > The First View: Register",
+    "rank": 1
+   },
+   {
+    "q": "Decorator that sends anonymous users to the login page",
+    "gold": "Tutorial > Blueprints and Views > Require Authentication in Other Views",
+    "top": "Patterns for Flask > View Decorators > Login Required Decorator",
+    "rank": null
+   },
+   {
+    "q": "Shared base HTML template that other pages extend in the tutorial",
+    "gold": "Tutorial > Templates > The Base Layout",
+    "top": "Tutorial > Templates > The Base Layout",
+    "rank": 1
+   },
+   {
+    "q": "Only allow the author of a post to edit it",
+    "gold": "Tutorial > Blog Blueprint > Update",
+    "top": "Tutorial > Blog Blueprint",
+    "rank": 3
+   },
+   {
+    "q": "Describe the project in pyproject.toml so it can be pip installed",
+    "gold": "Tutorial > Make the Project Installable > Describe the Project",
+    "top": "Tutorial > Make the Project Installable > Describe the Project",
+    "rank": 1
+   },
+   {
+    "q": "Measure how much of the code the tests exercise",
+    "gold": "Tutorial > Test Coverage > Running the Tests",
+    "top": "Tutorial > Test Coverage",
+    "rank": 2
+   },
+   {
+    "q": "Generate a random secret key for the production instance",
+    "gold": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "top": "Tutorial > Deploy to Production > Configure the Secret Key",
+    "rank": 1
+   },
+   {
+    "q": "Make a custom Jinja filter that reverses a string",
+    "gold": "Templates > Registering Filters",
+    "top": "Templates > Registering Filters",
+    "rank": 1
+   },
+   {
+    "q": "Inject a variable into every template automatically",
+    "gold": "Templates > Context Processors",
+    "top": "Templates > Context Processors",
+    "rank": 1
+   },
+   {
+    "q": "Which variables are available in templates without passing them?",
+    "gold": "Templates > Standard Context",
+    "top": "Templates > Context Processors",
+    "rank": 2
+   },
+   {
+    "q": "Turn off escaping for a block of trusted markup in a template",
+    "gold": "Templates > Controlling Autoescaping",
+    "top": "Quickstart > Rendering Templates",
+    "rank": null
+   },
+   {
+    "q": "Set up pytest fixtures that create an app and a client",
+    "gold": "Testing Flask Applications > Fixtures",
+    "top": "Testing Flask Applications > Fixtures",
+    "rank": 1
+   },
+   {
+    "q": "Post JSON to an endpoint from a test and check the reply",
+    "gold": "Testing Flask Applications > Sending Requests with the Test Client > JSON Data",
+    "top": "Tutorial > Test Coverage > Blog",
+    "rank": 5
+   },
+   {
+    "q": "Change what is stored in the session before a test request",
+    "gold": "Testing Flask Applications > Accessing and Modifying the Session",
+    "top": "Tutorial > Blueprints and Views > Login",
+    "rank": 3
+   },
+   {
+    "q": "Invoke a custom click command from a test",
+    "gold": "Testing Flask Applications > Running Commands with the CLI Runner",
+    "top": "Command Line Interface > Custom Commands",
+    "rank": 5
+   },
+   {
+    "q": "Report crashes to an error tracking service like Sentry",
+    "gold": "Handling Application Errors > Error Logging Tools",
+    "top": "Handling Application Errors > Error Logging Tools",
+    "rank": 1
+   },
+   {
+    "q": "Register a function that runs when a 404 happens",
+    "gold": "Handling Application Errors > Error Handlers > Registering",
+    "top": "Handling Application Errors > Error Handlers > Registering",
+    "rank": 1
+   },
+   {
+    "q": "Catch every HTTPException with one handler",
+    "gold": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "top": "Handling Application Errors > Error Handlers > Generic Exception Handlers",
+    "rank": 1
+   },
+   {
+    "q": "Serve a friendly page when something is not found",
+    "gold": "Handling Application Errors > Custom Error Pages",
+    "top": "Quickstart > Accessing Request Data > Context Locals",
+    "rank": 2
+   },
+   {
+    "q": "Respond with a JSON error body instead of HTML for my API",
+    "gold": "Handling Application Errors > Returning API Errors as JSON",
+    "top": "Handling Application Errors > Returning API Errors as JSON",
+    "rank": 1
+   },
+   {
+    "q": "Why should I never run the interactive debugger on a live server?",
+    "gold": "Debugging Application Errors > In Production",
+    "top": "Debugging Application Errors > The Built-In Debugger",
+    "rank": null
+   },
+   {
+    "q": "Use my IDE's debugger with the Flask app",
+    "gold": "Debugging Application Errors > External Debuggers",
+    "top": "Debugging Application Errors > External Debuggers",
+    "rank": 1
+   },
+   {
+    "q": "Configure logging with dictConfig before the app is created",
+    "gold": "Logging > Basic Configuration",
+    "top": "Logging > Basic Configuration",
+    "rank": 1
+   },
+   {
+    "q": "Get an email to the admins when an error is logged",
+    "gold": "Logging > Email Errors to Admins",
+    "top": "Handling Application Errors > Logging",
+    "rank": 3
+   },
+   {
+    "q": "Add the requested URL and remote address to each log line",
+    "gold": "Logging > Injecting Request Information",
+    "top": "Logging > Injecting Request Information",
+    "rank": 1
+   },
+   {
+    "q": "What does the SESSION_COOKIE_SECURE setting do?",
+    "gold": "Configuration Handling > Builtin Configuration Values",
+    "top": "Configuration Handling > Builtin Configuration Values",
+    "rank": 1
+   },
+   {
+    "q": "Load settings from a TOML or JSON file",
+    "gold": "Configuration Handling > Configuring from Data Files",
+    "top": "Configuration Handling > Configuring from Data Files",
+    "rank": 1
+   },
+   {
+    "q": "Read every FLASK_ prefixed environment variable into config",
+    "gold": "Configuration Handling > Configuring from Environment Variables",
+    "top": "Configuration Handling > Instance Folders",
+    "rank": 2
+   },
+   {
+    "q": "Keep separate settings for development and production using classes",
+    "gold": "Configuration Handling > Development / Production",
+    "top": "Configuration Handling > Development / Production",
+    "rank": 1
+   },
+   {
+    "q": "Where should files that change at runtime and shouldn't be in version control live?",
+    "gold": "Configuration Handling > Instance Folders",
+    "top": "Tutorial > Project Layout",
+    "rank": null
+   },
+   {
+    "q": "Record which templates were rendered during a test using blinker",
+    "gold": "Signals > Subscribing to Signals",
+    "top": "Signals > Subscribing to Signals",
+    "rank": 1
+   },
+   {
+    "q": "Define my own signal in an extension",
+    "gold": "Signals > Creating Signals",
+    "top": "Signals",
+    "rank": 4
+   },
+   {
+    "q": "Write a view as a class so I can reuse it for several models",
+    "gold": "Class-based Views > Basic Reusable View",
+    "top": "Class-based Views > Basic Reusable View",
+    "rank": 1
+   },
+   {
+    "q": "Are class-based view instances created per request?",
+    "gold": "Class-based Views > View Lifetime and self",
+    "top": "Class-based Views",
+    "rank": 2
+   },
+   {
+    "q": "Build a REST API where get, post and delete are separate methods on a class",
+    "gold": "Class-based Views > Method Dispatching and APIs",
+    "top": "Class-based Views > Method Dispatching and APIs",
+    "rank": 1
+   },
+   {
+    "q": "Step by step, what happens when a request comes in?",
+    "gold": "Application Structure and Lifecycle > How a Request is Handled",
+    "top": "Application Structure and Lifecycle > How a Request is Handled",
+    "rank": 1
+   },
+   {
+    "q": "Use current_app in a script that runs outside a request",
+    "gold": "The Application Context > Manually Push a Context",
+    "top": "The Application Context > Manually Push a Context",
+    "rank": 1
+   },
+   {
+    "q": "Where should I keep a database connection for the duration of a request?",
+    "gold": "The Application Context > Storing Data",
+    "top": "Tutorial > Define and Access the Database > Connect to the Database",
+    "rank": null
+   },
+   {
+    "q": "Run cleanup code after every request even if there was an exception",
+    "gold": "The Request Context > Callbacks and Errors > Teardown Callbacks",
+    "top": "The Request Context > Callbacks and Errors",
+    "rank": 2
+   },
+   {
+    "q": "Get the real object behind the request proxy",
+    "gold": "The Request Context > Notes On Proxies",
+    "top": "The Request Context > Notes On Proxies",
+    "rank": 1
+   },
+   {
+    "q": "Put a set of views under a common /admin prefix",
+    "gold": "Modular Applications with Blueprints > Registering Blueprints",
+    "top": "Configuration Handling > Builtin Configuration Values",
+    "rank": null
+   },
+   {
+    "q": "Register a blueprint inside another blueprint",
+    "gold": "Modular Applications with Blueprints > Nesting Blueprints",
+    "top": "Modular Applications with Blueprints > Registering Blueprints",
+    "rank": 3
+   },
+   {
+    "q": "Give a blueprint its own templates folder",
+    "gold": "Modular Applications with Blueprints > Blueprint Resources > Templates",
+    "top": "Modular Applications with Blueprints > Blueprint Resources > Templates",
+    "rank": 1
+   },
+   {
+    "q": "How do I find packages that add features to Flask?",
+    "gold": "Extensions > Finding Extensions",
+    "top": "Extensions > Finding Extensions",
+    "rank": 1
+   },
+   {
+    "q": "How does the flask command figure out where my app is?",
+    "gold": "Command Line Interface > Application Discovery",
+    "top": "Command Line Interface > Custom Commands",
+    "rank": 5
+   },
+   {
+    "q": "Load FLASK_APP from a .env file automatically",
+    "gold": "Command Line Interface > Environment Variables From dotenv",
+    "top": "Command Line Interface > Environment Variables From dotenv",
+    "rank": 1
+   },
+   {
+    "q": "Add my own subcommand to the flask CLI",
+    "gold": "Command Line Interface > Custom Commands",
+    "top": "Command Line Interface > Custom Commands > Application Context",
+    "rank": 4
+   },
+   {
+    "q": "Set up a run configuration for Flask in PyCharm",
+    "gold": "Command Line Interface > PyCharm Integration",
+    "top": "Command Line Interface > PyCharm Integration",
+    "rank": 1
+   },
+   {
+    "q": "The dev server says the port is already taken",
+    "gold": "Development Server > Command Line > Address already in use",
+    "top": "Development Server > Command Line > Address already in use",
+    "rank": 1
+   },
+   {
+    "q": "Simulate a request in a Python shell to poke at request data",
+    "gold": "Working with the Shell > Creating a Request Context",
+    "top": "The Request Context > Manually Push a Context",
+    "rank": 4
+   },
+   {
+    "q": "Serve two separate Flask apps under different URL paths in one process",
+    "gold": "Patterns for Flask > Application Dispatching > Dispatch by Path",
+    "top": "Patterns for Flask > Single-Page Applications",
+    "rank": 5
+   },
+   {
+    "q": "Initialise an extension without binding it to a specific app object",
+    "gold": "Patterns for Flask > Application Factories > Factories & Extensions",
+    "top": "Quickstart > Accessing Request Data > Context Locals",
+    "rank": null
+   },
+   {
+    "q": "Run slow jobs in the background with a task queue",
+    "gold": "Patterns for Flask > Background Tasks with Celery",
+    "top": "Patterns for Flask > Background Tasks with Celery",
+    "rank": 1
+   },
+   {
+    "q": "Check whether a Celery job has finished and get its return value",
+    "gold": "Patterns for Flask > Background Tasks with Celery > Getting Results",
+    "top": "Patterns for Flask > Background Tasks with Celery > Application Factory",
+    "rank": 2
+   },
+   {
+    "q": "Change the response from inside a view before it is created, like setting a cookie later",
+    "gold": "Patterns for Flask > Deferred Request Callbacks",
+    "top": "Configuration Handling > Builtin Configuration Values",
+    "rank": null
+   },
+   {
+    "q": "Show a little icon in the browser tab for my site",
+    "gold": "Patterns for Flask > Adding a favicon",
+    "top": "Patterns for Flask > Adding a favicon",
+    "rank": 1
+   },
+   {
+    "q": "Limit the size of uploaded files",
+    "gold": "Patterns for Flask > Uploading Files > Improving Uploads",
+    "top": "Patterns for Flask > Uploading Files",
+    "rank": 2
+   },
+   {
+    "q": "Show error and info flash messages with different styles",
+    "gold": "Patterns for Flask > Message Flashing > Flashing With Categories",
+    "top": "Patterns for Flask > Message Flashing > Simple Flashing",
+    "rank": 3
+   },
+   {
+    "q": "Call my Flask endpoint from browser JavaScript and send JSON",
+    "gold": "Patterns for Flask > JavaScript, fetch, and JSON > Making a Request with fetch",
+    "top": "Patterns for Flask > JavaScript, fetch, and JSON > Rendering Templates",
+    "rank": 4
+   },
+   {
+    "q": "Import views only when they are first used to speed up startup",
+    "gold": "Patterns for Flask > Lazily Loading Views",
+    "top": "Patterns for Flask > Large Applications as Packages > Simple Packages",
+    "rank": null
+   },
+   {
+    "q": "My proxy only allows GET and POST; how do I send PATCH?",
+    "gold": "Patterns for Flask > Adding HTTP Method Overrides",
+    "top": "Class-based Views > Method Dispatching and APIs",
+    "rank": null
+   },
+   {
+    "q": "Use a document database with an ODM in Flask",
+    "gold": "Patterns for Flask > MongoDB with MongoEngine",
+    "top": "Patterns for Flask > MongoDB with MongoEngine > Mapping Documents",
+    "rank": 3
+   },
+   {
+    "q": "Turn my single module app into a package as it grows",
+    "gold": "Patterns for Flask > Large Applications as Packages > Simple Packages",
+    "top": "Patterns for Flask > Large Applications as Packages > Simple Packages",
+    "rank": 1
+   },
+   {
+    "q": "Compute a hash of the raw request body as it is read",
+    "gold": "Patterns for Flask > Request Content Checksums",
+    "top": "Patterns for Flask > Request Content Checksums",
+    "rank": 1
+   },
+   {
+    "q": "Serve a React build where every unknown path returns index.html",
+    "gold": "Patterns for Flask > Single-Page Applications",
+    "top": "Quickstart > Routing > URL Building",
+    "rank": null
+   },
+   {
+    "q": "Define models with the ORM declarative base without the extension",
+    "gold": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "top": "Patterns for Flask > SQLAlchemy in Flask > Declarative",
+    "rank": 1
+   },
+   {
+    "q": "Helper that runs a query and returns rows as dictionaries with sqlite3",
+    "gold": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying",
+    "top": "Patterns for Flask > Using SQLite 3 with Flask > Easy Querying",
+    "rank": 1
+   },
+   {
+    "q": "Send a large CSV to the client piece by piece with a generator",
+    "gold": "Patterns for Flask > Streaming Contents > Basic Usage",
+    "top": "Patterns for Flask > Streaming Contents > Streaming from Templates",
+    "rank": 3
+   },
+   {
+    "q": "Child page that overrides blocks of a parent template",
+    "gold": "Patterns for Flask > Template Inheritance > Child Template",
+    "top": "Patterns for Flask > Template Inheritance > Child Template",
+    "rank": 1
+   },
+   {
+    "q": "Put the language code in every URL like /de/about",
+    "gold": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "top": "Patterns for Flask > Using URL Processors > Internationalized Application URLs",
+    "rank": 1
+   },
+   {
+    "q": "Write a decorator that caches a view's output",
+    "gold": "Patterns for Flask > View Decorators > Caching Decorator",
+    "top": "Patterns for Flask > View Decorators > Caching Decorator",
+    "rank": 1
+   },
+   {
+    "q": "Validate a registration form with WTForms in the view",
+    "gold": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "top": "Patterns for Flask > Form Validation with WTForms > In the View",
+    "rank": 1
+   },
+   {
+    "q": "Protect forms against cross-site request forgery",
+    "gold": "Security Considerations > Cross-Site Request Forgery (CSRF)",
+    "top": "Security Considerations > Cross-Site Request Forgery (CSRF)",
+    "rank": 1
+   },
+   {
+    "q": "Tell browsers to only connect over HTTPS in future",
+    "gold": "Security Considerations > Security Headers > HTTP Strict Transport Security (HSTS)",
+    "top": "Tutorial > Define and Access the Database > Connect to the Database",
+    "rank": null
+   },
+   {
+    "q": "Stop other sites from embedding my pages in an iframe",
+    "gold": "Security Considerations > Security Headers > X-Frame-Options",
+    "top": "Security Considerations > Security Headers > X-Frame-Options",
+    "rank": 1
+   },
+   {
+    "q": "Restrict where scripts and styles can load from",
+    "gold": "Security Considerations > Security Headers > Content Security Policy (CSP)",
+    "top": "Command Line Interface > Custom Scripts",
+    "rank": null
+   },
+   {
+    "q": "Run the app with gunicorn and four worker processes",
+    "gold": "Deploying to Production > Gunicorn > Running",
+    "top": "Deploying to Production > Gunicorn",
+    "rank": 2
+   },
+   {
+    "q": "Pure-Python production WSGI server that works on Windows",
+    "gold": "Deploying to Production > Waitress",
+    "top": "Deploying to Production > Waitress",
+    "rank": 1
+   },
+   {
+    "q": "Configure nginx as a reverse proxy in front of the app",
+    "gold": "Deploying to Production > nginx > Configuration",
+    "top": "Deploying to Production > nginx",
+    "rank": 4
+   },
+   {
+    "q": "My app sees the proxy's IP instead of the client's, how do I fix url_for and remote_addr?",
+    "gold": "Deploying to Production > Tell Flask it is Behind a Proxy",
+    "top": "Deploying to Production > Waitress > Binding Externally",
+    "rank": null
+   },
+   {
+    "q": "Serve the Flask app from Apache with the mod_wsgi module",
+    "gold": "Deploying to Production > mod_wsgi",
+    "top": "Deploying to Production > mod_wsgi",
+    "rank": 1
+   },
+   {
+    "q": "Does making views async make Flask faster?",
+    "gold": "Using async and await > Performance",
+    "top": "Using async and await > Performance",
+    "rank": 1
+   },
+   {
+    "q": "When should I use Quart instead of Flask?",
+    "gold": "Using async and await > When to use Quart instead",
+    "top": "Using async and await > When to use Quart instead",
+    "rank": 1
+   },
+   {
+    "q": "Why does Flask make you create an explicit app object instead of a global one?",
+    "gold": "Design Decisions in Flask > The Explicit Application Object",
+    "top": "Design Decisions in Flask > The Explicit Application Object",
+    "rank": 1
+   },
+   {
+    "q": "What does the word micro in microframework actually mean?",
+    "gold": "Design Decisions in Flask > What does \"micro\" mean?",
+    "top": "Design Decisions in Flask > What does \"micro\" mean?",
+    "rank": 1
+   },
+   {
+    "q": "What should I call my extension package on PyPI?",
+    "gold": "Flask Extension Development > Naming",
+    "top": "Extensions > Finding Extensions",
+    "rank": null
+   },
+   {
+    "q": "Support init_app so my extension works with the factory pattern",
+    "gold": "Flask Extension Development > The Extension Class and Initialization",
+    "top": "Flask Extension Development > The Extension Class and Initialization",
+    "rank": 1
+   },
+   {
+    "q": "Why choose this library over argparse?",
+    "gold": "Why Click? > Why not Argparse?",
+    "top": "Why Click? > Why not Argparse?",
+    "rank": 1
+   },
+   {
+    "q": "Print text in a way that works on every terminal and encoding",
+    "gold": "Quickstart > Echoing",
+    "top": "Utilities > Printing to Stdout",
+    "rank": null
+   },
+   {
+    "q": "Group several commands under one entry point",
+    "gold": "Quickstart > Nesting Commands",
+    "top": "Commands and Groups",
+    "rank": null
+   },
+   {
+    "q": "Expose my CLI as a console script when the package is installed",
+    "gold": "Setuptools Integration > Introduction",
+    "top": "Setuptools Integration > Scripts in Packages",
+    "rank": 3
+   },
+   {
+    "q": "What is the difference between an option and an argument?",
+    "gold": "Parameters > Differences",
+    "top": "Parameters",
+    "rank": 3
+   },
+   {
+    "q": "Write a custom type that converts input and reports bad values",
+    "gold": "Parameters > Implementing Custom Types",
+    "top": "Parameters > Implementing Custom Types",
+    "rank": 1
+   },
+   {
+    "q": "Accept an option that takes exactly two numbers",
+    "gold": "Options > Multi Value Options",
+    "top": "Parameters > Differences",
+    "rank": null
+   },
+   {
+    "q": "Let the user pass --tag several times and collect them",
+    "gold": "Options > Multiple Options",
+    "top": "Utilities > Waiting for Key Press",
+    "rank": null
+   },
+   {
+    "q": "Support -vvv for increasing verbosity",
+    "gold": "Options > Counting",
+    "top": "Options > Counting",
+    "rank": 1
+   },
+   {
+    "q": "Make a --shout/--no-shout on-off switch",
+    "gold": "Options > Boolean Flags",
+    "top": "Options > Boolean Flags",
+    "rank": 1
+   },
+   {
+    "q": "Restrict an option to one of a few allowed strings",
+    "gold": "Options > Choice Options",
+    "top": "Advanced Patterns > Forwarding Unknown Options",
+    "rank": null
+   },
+   {
+    "q": "Ask for a password with hidden input and confirmation",
+    "gold": "Options > Password Prompts",
+    "top": "User Input Prompts > Confirmation Prompts",
+    "rank": 3
+   },
+   {
+    "q": "Make --version exit immediately before other options are processed",
+    "gold": "Options > Callbacks and Eager Options",
+    "top": "Options > Callbacks and Eager Options",
+    "rank": 1
+   },
+   {
+    "q": "Add a --yes flag to skip the are-you-sure question for dangerous commands",
+    "gold": "Options > Yes Parameters",
+    "top": "Options > Yes Parameters",
+    "rank": 1
+   },
+   {
+    "q": "Read an option's value from an environment variable with a prefix",
+    "gold": "Options > Values from Environment Variables",
+    "top": "Options > Values from Environment Variables",
+    "rank": 1
+   },
+   {
+    "q": "Clamp a number to a minimum and maximum",
+    "gold": "Options > Range Options",
+    "top": "Documenting Scripts > Help Texts",
+    "rank": null
+   },
+   {
+    "q": "Accept any number of filenames as positional parameters",
+    "gold": "Arguments > Variadic Arguments",
+    "top": "Parameters > Parameter Names",
+    "rank": null
+   },
+   {
+    "q": "Take a file argument that can also be - for stdin",
+    "gold": "Arguments > File Arguments",
+    "top": "Arguments > File Arguments",
+    "rank": 1
+   },
+   {
+    "q": "Pass an argument that starts with a dash without it being treated as an option",
+    "gold": "Arguments > Option-Like Arguments",
+    "top": "Arguments > Option-Like Arguments",
+    "rank": 1
+   },
+   {
+    "q": "Share an object between a group and its subcommands",
+    "gold": "Commands and Groups > Nested Handling and Contexts",
+    "top": "Commands and Groups > Multi Command Pipelines",
+    "rank": 4
+   },
+   {
+    "q": "Run the group callback even when no subcommand is given",
+    "gold": "Commands and Groups > Group Invocation Without Command",
+    "top": "Commands and Groups > Multi Command Pipelines",
+    "rank": 3
+   },
+   {
+    "q": "Load subcommands dynamically from files in a folder",
+    "gold": "Commands and Groups > Custom Multi Commands",
+    "top": "Complex Applications > Lazily Loading Subcommands",
+    "rank": null
+   },
+   {
+    "q": "Run several subcommands in one invocation",
+    "gold": "Commands and Groups > Multi Command Chaining",
+    "top": "Commands and Groups > Callback Invocation",
+    "rank": 5
+   },
+   {
+    "q": "Set default values for options from a config file via the context",
+    "gold": "Commands and Groups > Context Defaults",
+    "top": "Advanced Patterns > Forwarding Unknown Options",
+    "rank": null
+   },
+   {
+    "q": "Ask the user yes or no before continuing",
+    "gold": "User Input Prompts > Confirmation Prompts",
+    "top": "Advanced Patterns > Callback Evaluation Order",
+    "rank": 4
+   },
+   {
+    "q": "Write help text for my command using the docstring",
+    "gold": "Documenting Scripts > Help Texts",
+    "top": "Documenting Scripts > Help Texts",
+    "rank": 1
+   },
+   {
+    "q": "Keep my example output from being re-wrapped in help",
+    "gold": "Documenting Scripts > Preventing Rewrapping",
+    "top": "Documenting Scripts > Help Texts",
+    "rank": 4
+   },
+   {
+    "q": "Use -h as well as --help",
+    "gold": "Documenting Scripts > Help Parameter Customization",
+    "top": "Documenting Scripts > Help Texts",
+    "rank": 3
+   },
+   {
+    "q": "Build a tool with subcommands like git's clone and commit",
+    "gold": "Complex Applications > Building a Git Clone",
+    "top": "Complex Applications > Building a Git Clone",
+    "rank": 1
+   },
+   {
+    "q": "Import subcommand modules only when that subcommand runs",
+    "gold": "Complex Applications > Lazily Loading Subcommands",
+    "top": "Complex Applications > Lazily Loading Subcommands",
+    "rank": 1
+   },
+   {
+    "q": "Let users type a shorter prefix of a command name",
+    "gold": "Advanced Patterns > Command Aliases",
+    "top": "Options > Other Prefix Characters",
+    "rank": null
+   },
+   {
+    "q": "Call another command from inside a command",
+    "gold": "Advanced Patterns > Invoking Other Commands",
+    "top": "Advanced Patterns > Invoking Other Commands",
+    "rank": 1
+   },
+   {
+    "q": "Pass options I don't recognise through to another program",
+    "gold": "Advanced Patterns > Forwarding Unknown Options",
+    "top": "Commands and Groups > Passing Parameters",
+    "rank": 2
+   },
+   {
+    "q": "Close a database connection when the command finishes",
+    "gold": "Advanced Patterns > Managing Resources",
+    "top": "Quickstart > Nesting Commands",
+    "rank": 2
+   },
+   {
+    "q": "Was this value typed by the user or did it come from the default?",
+    "gold": "Advanced Patterns > Detecting the Source of a Parameter",
+    "top": "Options > Basic Value Options",
+    "rank": null
+   },
+   {
+    "q": "Invoke my CLI in a unit test and check the exit code and output",
+    "gold": "Testing Click Applications > Basic Testing",
+    "top": "Testing Click Applications > Basic Testing",
+    "rank": 1
+   },
+   {
+    "q": "Run a test that writes files inside a temporary directory",
+    "gold": "Testing Click Applications > File System Isolation",
+    "top": "Testing Click Applications > File System Isolation",
+    "rank": 1
+   },
+   {
+    "q": "Feed text to stdin during a test",
+    "gold": "Testing Click Applications > Input Streams",
+    "top": "Testing Click Applications > Basic Testing",
+    "rank": 4
+   },
+   {
+    "q": "Print coloured and bold text in the terminal",
+    "gold": "Utilities > ANSI Colors",
+    "top": "Utilities > Printing to Stdout",
+    "rank": 5
+   },
+   {
+    "q": "Show long output through less",
+    "gold": "Utilities > Pager Support",
+    "top": "Utilities > Pager Support",
+    "rank": 1
+   },
+   {
+    "q": "Open the user's text editor and get back what they typed",
+    "gold": "Utilities > Launching Editors",
+    "top": "Utilities > Launching Editors",
+    "rank": 1
+   },
+   {
+    "q": "Where should my app store its config files on each OS?",
+    "gold": "Utilities > Finding Application Folders",
+    "top": "Shell Completion > Enabling Completion",
+    "rank": 4
+   },
+   {
+    "q": "Display a progress bar while iterating",
+    "gold": "Utilities > Showing Progress Bars",
+    "top": "Utilities > Showing Progress Bars",
+    "rank": 1
+   },
+   {
+    "q": "Turn on tab completion for bash or zsh",
+    "gold": "Shell Completion > Enabling Completion",
+    "top": "Shell Completion > Enabling Completion",
+    "rank": 1
+   },
+   {
+    "q": "Suggest values for an option when the user presses tab",
+    "gold": "Shell Completion > Overriding Value Completion",
+    "top": "Shell Completion > Enabling Completion",
+    "rank": null
+   },
+   {
+    "q": "Which exception should I raise to report bad usage?",
+    "gold": "Exception Handling > Which Exceptions Exist?",
+    "top": "Exception Handling",
+    "rank": 3
+   },
+   {
+    "q": "Stop the library from catching exceptions so I can handle them myself",
+    "gold": "Exception Handling > What if I don't want that?",
+    "top": "Exception Handling > What if I don't want that?",
+    "rank": 1
+   },
+   {
+    "q": "Arguments with invalid bytes in filenames on Linux",
+    "gold": "Unicode Support > Surrogate Handling",
+    "top": "Unicode Support",
+    "rank": 2
+   }
+  ]
+ }
+]

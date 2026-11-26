@@ -68,9 +68,12 @@ def table(results: list[Result]) -> str:
 
 def main() -> int:
     from .baselines import BM25, Dense, TfIdf
+    from .stair import DSILite, StairLite
 
     docs, qs = load_docs(), load_questions()
-    results = [evaluate(m, docs, qs) for m in (BM25, TfIdf, Dense)]
+    results = [evaluate(m, docs, qs) for m in (BM25, TfIdf, Dense, DSILite, StairLite)]
+    out = ROOT / "docs" / "results.json"
+    out.write_text(json.dumps([{k: v for k, v in r.__dict__.items()} for r in results], indent=1))
     print(f"{len(qs)} held-out questions over {sum(len(d.sections) for d in docs.values())} sections\n")
     print(table(results))
     return 0

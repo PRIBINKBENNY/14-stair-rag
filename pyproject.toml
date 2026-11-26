@@ -1,6 +1,6 @@
 [project]
 name = "stair-rag"
-version = "0.1.0"
+version = "0.2.0"
 description = "STAIR-style structure-aware retrieval over a PDF's table of contents, on a laptop CPU"
 requires-python = ">=3.10"
 dependencies = ["pymupdf>=1.24", "numpy", "scikit-learn"]
